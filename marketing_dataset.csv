@@ -1,0 +1,601 @@
+Client,Industry,Platform,Content_Type,Content_Topic,Posting_Day,Posting_Time,Reach,Impressions,Likes,Comments,Shares,Saves,Video_Views,Watch_Time_Hours,Clicks,Leads,Ad_Spend,Revenue,Performance_Score
+Client_27,Real Estate,Instagram,Reel/Video,Educational,Thursday,17:00,25795,30502,976,120,85,271,12996,89.41,288,5,358.68,5654.13,37.87
+Client_25,Fashion,Facebook,Reel/Video,Product Promo,Friday,12:00,10860,14220,512,33,59,85,6083,22.62,476,16,451.35,14353.54,42.68
+Client_24,Real Estate,Facebook,Carousel,Educational,Wednesday,13:00,10390,11645,757,96,89,205,0,0.0,464,11,0.0,11290.29,74.26
+Client_15,Real Estate,LinkedIn,Single Image,Product Promo,Sunday,13:00,3095,4274,222,24,8,54,0,0.0,51,1,426.54,1295.71,66.95
+Client_9,Tech,Twitter,Single Image,Educational,Saturday,16:00,6734,7833,642,88,33,148,0,0.0,173,8,0.0,3085.86,91.01
+Client_25,Healthcare,Facebook,Text/Thread,Meme/Trend,Friday,12:00,7265,8861,272,40,19,32,0,0.0,86,1,485.64,748.81,33.61
+Client_41,Real Estate,Instagram,Reel/Video,Educational,Tuesday,13:00,26850,36661,2149,272,116,341,16403,46.08,1044,40,329.22,13533.36,72.11
+Client_35,Healthcare,LinkedIn,Reel/Video,Educational,Tuesday,18:00,23597,28251,508,72,54,135,13906,46.46,1064,50,452.55,63041.51,21.92
+Client_42,Finance,Twitter,Carousel,Behind the Scenes,Thursday,22:00,10578,13310,724,106,81,181,0,0.0,397,15,0.0,22405.41,69.45
+Client_16,Fashion,Twitter,Reel/Video,Behind the Scenes,Saturday,15:00,26023,30379,1224,133,52,176,12798,114.07,498,23,0.0,6718.63,40.97
+Client_27,Real Estate,LinkedIn,Carousel,Meme/Trend,Sunday,19:00,6661,9196,437,42,43,114,0,0.0,117,1,0.0,660.59,64.23
+Client_4,Tech,Instagram,Reel/Video,Product Promo,Monday,22:00,11685,14264,550,74,24,75,7625,52.46,247,4,293.72,5279.02,41.62
+Client_45,Food,LinkedIn,Carousel,Meme/Trend,Tuesday,11:00,2884,3592,106,9,2,18,0,0.0,142,2,0.0,1141.65,31.49
+Client_5,Tech,Facebook,Carousel,Product Promo,Saturday,21:00,15583,19848,987,123,25,214,0,0.0,469,20,81.28,17203.54,58.24
+Client_14,Tech,LinkedIn,Text/Thread,Behind the Scenes,Tuesday,12:00,3974,5493,260,28,6,30,0,0.0,144,12,0.0,16981.42,54.85
+Client_23,Real Estate,Twitter,Carousel,Product Promo,Tuesday,13:00,7433,9615,420,60,47,42,0,0.0,259,8,90.29,3816.8,51.5
+Client_7,Food,Facebook,Carousel,Educational,Wednesday,09:00,10311,13921,786,87,93,181,0,0.0,106,4,0.0,5645.13,74.83
+Client_1,Finance,Instagram,Carousel,Behind the Scenes,Sunday,10:00,10051,11905,370,31,32,100,0,0.0,303,6,100.76,4503.89,35.67
+Client_9,Real Estate,Facebook,Carousel,Product Promo,Wednesday,13:00,11420,14075,873,92,27,252,0,0.0,429,6,509.03,5743.57,73.28
+Client_27,Fashion,Instagram,Single Image,Product Promo,Tuesday,19:00,2184,2849,160,13,12,43,0,0.0,106,4,525.53,5876.27,70.23
+Client_15,Real Estate,Facebook,Text/Thread,Educational,Monday,18:00,5555,7550,471,36,46,57,0,0.0,249,11,159.77,15333.86,73.87
+Client_8,Finance,LinkedIn,Text/Thread,Behind the Scenes,Tuesday,17:00,2192,2594,56,7,3,11,0,0.0,81,3,0.0,4263.02,23.63
+Client_35,Tech,Facebook,Reel/Video,Educational,Wednesday,14:00,38693,49487,1843,237,117,547,21511,247.87,681,8,0.0,1617.59,47.71
+Client_13,Healthcare,Instagram,Single Image,Meme/Trend,Saturday,14:00,7396,8832,649,79,32,105,0,0.0,194,5,0.0,4603.68,78.68
+Client_33,Food,LinkedIn,Single Image,Meme/Trend,Sunday,22:00,4833,6110,96,7,6,20,0,0.0,174,4,0.0,4313.26,17.96
+Client_30,Finance,LinkedIn,Reel/Video,Meme/Trend,Saturday,17:00,17829,22368,1259,105,128,315,13461,66.79,320,3,591.16,2983.97,68.18
+Client_4,Food,LinkedIn,Text/Thread,Educational,Sunday,09:00,1779,2170,56,6,6,15,0,0.0,80,3,146.74,4336.07,31.39
+Client_36,Food,Twitter,Carousel,Meme/Trend,Tuesday,19:00,12849,16707,1272,139,146,353,0,0.0,443,17,0.0,21755.58,100.0
+Client_22,Finance,Twitter,Text/Thread,Behind the Scenes,Friday,09:00,3047,4038,265,20,25,52,0,0.0,59,1,0.0,504.84,79.92
+Client_50,Fashion,LinkedIn,Carousel,Product Promo,Sunday,22:00,3873,4705,124,8,7,20,0,0.0,110,1,0.0,706.32,27.62
+Client_25,Tech,Twitter,Text/Thread,Behind the Scenes,Saturday,18:00,1189,1644,52,4,5,13,0,0.0,37,1,318.53,554.82,41.87
+Client_30,Food,Twitter,Carousel,Educational,Monday,12:00,7734,10640,761,78,84,166,0,0.0,282,3,0.0,1129.23,94.72
+Client_35,Fashion,Twitter,Single Image,Product Promo,Wednesday,11:00,4005,4951,188,25,8,54,0,0.0,107,4,0.0,900.79,46.19
+Client_39,Tech,Instagram,Reel/Video,Product Promo,Sunday,21:00,11899,16478,427,22,15,53,9900,81.78,222,8,0.0,3345.01,29.23
+Client_39,Tech,LinkedIn,Single Image,Product Promo,Sunday,17:00,4367,5561,411,44,45,71,0,0.0,208,7,106.05,8429.58,87.96
+Client_30,Healthcare,Instagram,Single Image,Educational,Thursday,10:00,2267,2785,112,11,6,30,0,0.0,97,1,0.0,1026.26,47.18
+Client_22,Food,Facebook,Text/Thread,Product Promo,Thursday,21:00,2528,3111,198,15,20,52,0,0.0,34,1,462.76,940.8,75.84
+Client_49,Food,Facebook,Carousel,Educational,Saturday,15:00,16394,19076,1374,115,148,330,0,0.0,345,3,97.09,3408.29,80.72
+Client_36,Tech,Twitter,Text/Thread,Behind the Scenes,Wednesday,19:00,4556,5138,171,20,8,36,0,0.0,131,4,0.0,5982.48,34.7
+Client_49,Finance,Twitter,Single Image,Behind the Scenes,Monday,21:00,4890,5747,145,10,4,30,0,0.0,197,3,456.23,1678.35,26.0
+Client_1,Fashion,LinkedIn,Single Image,Behind the Scenes,Thursday,15:00,4919,5943,217,26,7,23,0,0.0,59,1,400.83,1178.63,37.34
+Client_6,Fashion,Twitter,Single Image,Educational,Monday,16:00,6393,8884,256,34,8,28,0,0.0,189,6,133.45,7526.91,34.3
+Client_43,Healthcare,Twitter,Carousel,Product Promo,Tuesday,11:00,15627,18972,1448,115,114,268,0,0.0,511,6,571.17,2820.75,83.73
+Client_41,Fashion,LinkedIn,Reel/Video,Educational,Thursday,09:00,9396,10343,526,57,25,76,6330,60.85,264,9,0.0,11017.59,48.97
+Client_18,Finance,LinkedIn,Carousel,Meme/Trend,Thursday,09:00,7777,10483,199,13,10,49,0,0.0,254,5,307.78,2976.59,23.44
+Client_49,Real Estate,Instagram,Text/Thread,Educational,Thursday,16:00,9433,11288,377,22,43,100,0,0.0,311,14,0.0,13287.7,38.65
+Client_19,Fashion,Twitter,Single Image,Meme/Trend,Sunday,20:00,8513,11910,467,61,54,90,0,0.0,224,5,521.75,3143.72,53.1
+Client_13,Tech,Instagram,Text/Thread,Behind the Scenes,Friday,20:00,3612,4314,165,24,9,33,0,0.0,178,6,0.0,4423.33,43.02
+Client_27,Tech,Twitter,Text/Thread,Product Promo,Tuesday,21:00,8041,9336,514,73,32,123,0,0.0,119,0,440.38,0.0,62.08
+Client_36,Tech,Instagram,Text/Thread,Educational,Thursday,11:00,7235,9364,233,33,11,56,0,0.0,192,5,0.0,2584.25,30.96
+Client_29,Finance,LinkedIn,Reel/Video,Meme/Trend,Wednesday,13:00,16741,22295,1479,124,146,226,8935,87.89,728,24,0.0,31796.13,79.36
+Client_25,Finance,Twitter,Text/Thread,Meme/Trend,Saturday,20:00,1775,2415,174,12,10,47,0,0.0,46,1,0.0,1116.8,92.1
+Client_10,Tech,LinkedIn,Text/Thread,Product Promo,Thursday,20:00,4613,5249,448,37,13,120,0,0.0,64,8,447.34,5863.78,90.12
+Client_3,Healthcare,Facebook,Single Image,Product Promo,Tuesday,18:00,4152,5430,298,40,31,81,0,0.0,104,2,0.0,2668.2,72.91
+Client_24,Real Estate,Facebook,Carousel,Meme/Trend,Tuesday,11:00,15147,17072,1488,187,134,178,0,0.0,252,5,75.3,6174.93,88.25
+Client_43,Fashion,Twitter,Carousel,Product Promo,Sunday,15:00,6585,7589,452,39,39,90,0,0.0,219,4,0.0,3189.77,63.34
+Client_25,Tech,Facebook,Carousel,Behind the Scenes,Friday,12:00,8943,11022,426,46,35,78,0,0.0,178,7,599.66,9165.35,44.01
+Client_40,Real Estate,Facebook,Reel/Video,Behind the Scenes,Saturday,20:00,33939,41362,700,95,68,206,27844,279.07,1470,67,383.89,44087.16,21.19
+Client_33,Real Estate,LinkedIn,Reel/Video,Behind the Scenes,Sunday,10:00,14728,19056,658,61,51,162,8137,45.95,587,9,482.58,12054.59,42.57
+Client_36,Finance,Facebook,Text/Thread,Behind the Scenes,Monday,20:00,2021,2675,95,5,11,12,0,0.0,98,4,0.0,5829.8,40.94
+Client_40,Finance,Twitter,Reel/Video,Educational,Saturday,09:00,21653,27303,1220,143,106,264,17657,210.46,310,5,390.75,7130.6,53.84
+Client_45,Real Estate,Twitter,Single Image,Meme/Trend,Friday,19:00,4843,5920,151,21,7,29,0,0.0,67,3,263.76,2046.94,28.89
+Client_35,Real Estate,LinkedIn,Text/Thread,Behind the Scenes,Monday,14:00,4494,5076,265,24,30,28,0,0.0,111,3,520.5,987.48,51.94
+Client_9,Tech,Facebook,Carousel,Educational,Monday,21:00,14692,20344,1262,74,52,287,0,0.0,717,8,0.0,4133.12,76.7
+Client_8,Fashion,LinkedIn,Carousel,Product Promo,Tuesday,08:00,8995,10781,286,40,5,77,0,0.0,142,2,0.0,2476.14,30.51
+Client_7,Healthcare,Facebook,Carousel,Meme/Trend,Friday,11:00,19737,23627,669,36,63,137,0,0.0,786,22,0.0,19078.61,30.85
+Client_6,Food,Instagram,Single Image,Behind the Scenes,Friday,10:00,7873,10179,177,26,18,32,0,0.0,112,4,0.0,1182.15,21.62
+Client_45,Finance,Instagram,Carousel,Product Promo,Sunday,18:00,10675,13741,713,86,41,156,0,0.0,232,7,0.0,2302.52,62.77
+Client_10,Food,LinkedIn,Text/Thread,Meme/Trend,Monday,09:00,580,792,30,3,1,7,0,0.0,13,0,0.0,0.0,47.55
+Client_47,Food,Instagram,Reel/Video,Product Promo,Wednesday,17:00,47065,53134,3723,488,281,808,30205,180.71,700,16,0.0,21256.32,75.76
+Client_28,Tech,Facebook,Single Image,Product Promo,Friday,22:00,1995,2540,73,8,3,8,0,0.0,87,2,0.0,1892.66,31.02
+Client_30,Fashion,Facebook,Reel/Video,Behind the Scenes,Tuesday,13:00,42606,50359,3450,490,190,470,22307,204.52,544,21,100.47,18682.18,72.63
+Client_29,Healthcare,Facebook,Single Image,Meme/Trend,Wednesday,11:00,8629,11035,782,51,74,85,0,0.0,114,3,0.0,2494.08,77.34
+Client_9,Food,Instagram,Single Image,Behind the Scenes,Wednesday,13:00,2016,2284,149,16,10,24,0,0.0,37,1,54.23,591.85,66.4
+Client_21,Food,Instagram,Reel/Video,Meme/Trend,Friday,14:00,34253,45354,1166,102,105,233,29480,312.95,441,19,289.92,15155.93,31.54
+Client_16,Tech,Twitter,Single Image,Meme/Trend,Friday,14:00,7439,9086,723,48,82,138,0,0.0,279,6,0.0,7786.98,89.62
+Client_42,Finance,Instagram,Text/Thread,Educational,Tuesday,09:00,8892,11770,335,42,9,75,0,0.0,277,4,0.0,2625.72,34.88
+Client_37,Fashion,LinkedIn,Single Image,Behind the Scenes,Sunday,18:00,3931,4528,126,15,3,36,0,0.0,138,3,0.0,3256.42,30.8
+Client_24,Food,Facebook,Carousel,Behind the Scenes,Monday,18:00,12916,14472,715,57,33,79,0,0.0,391,8,0.0,1991.12,46.04
+Client_4,Food,Instagram,Text/Thread,Meme/Trend,Monday,20:00,9529,12140,918,113,22,258,0,0.0,313,5,0.0,4258.89,92.55
+Client_4,Healthcare,Facebook,Reel/Video,Behind the Scenes,Monday,13:00,27262,35272,630,76,75,129,20561,129.86,1273,32,0.0,34642.15,22.46
+Client_42,Finance,Instagram,Text/Thread,Meme/Trend,Tuesday,17:00,5887,6920,518,75,41,67,0,0.0,78,2,0.0,1206.6,80.11
+Client_24,Healthcare,Instagram,Single Image,Behind the Scenes,Tuesday,11:00,5859,7106,488,64,42,129,0,0.0,231,8,405.31,6003.43,83.01
+Client_39,Fashion,Facebook,Text/Thread,Meme/Trend,Tuesday,10:00,7331,8562,227,13,23,27,0,0.0,299,12,414.06,16071.73,26.61
+Client_16,Real Estate,LinkedIn,Carousel,Behind the Scenes,Sunday,20:00,6785,8354,358,42,15,67,0,0.0,145,5,0.0,2521.02,47.79
+Client_17,Finance,Twitter,Carousel,Product Promo,Saturday,15:00,13684,17836,898,84,87,229,0,0.0,412,11,499.29,13658.01,63.81
+Client_27,Real Estate,Facebook,Reel/Video,Product Promo,Thursday,16:00,49976,67655,4402,345,423,680,45436,191.3,1374,65,499.19,87751.22,78.75
+Client_9,Food,Facebook,Carousel,Meme/Trend,Thursday,17:00,10276,14369,513,27,58,137,0,0.0,369,15,71.07,20889.23,48.12
+Client_40,Tech,Instagram,Reel/Video,Meme/Trend,Monday,09:00,12568,14789,1090,114,101,224,6408,35.75,277,3,0.0,3091.91,81.84
+Client_34,Real Estate,Twitter,Reel/Video,Product Promo,Thursday,21:00,12027,15089,473,30,29,105,7124,48.64,439,5,0.0,1439.92,35.63
+Client_23,Real Estate,Twitter,Reel/Video,Behind the Scenes,Sunday,18:00,12695,15437,633,78,35,71,7291,66.83,179,5,0.0,1867.16,43.29
+Client_26,Real Estate,LinkedIn,Text/Thread,Meme/Trend,Wednesday,08:00,3129,3891,108,6,9,31,0,0.0,35,0,537.18,0.0,33.11
+Client_25,Finance,LinkedIn,Single Image,Behind the Scenes,Tuesday,15:00,3309,4495,78,9,3,20,0,0.0,90,2,0.0,2726.06,22.36
+Client_39,Healthcare,Twitter,Single Image,Meme/Trend,Tuesday,19:00,7736,9128,205,18,12,61,0,0.0,133,2,94.04,2118.39,25.74
+Client_48,Food,Twitter,Single Image,Educational,Monday,10:00,1391,1547,124,10,14,19,0,0.0,68,3,419.15,2184.22,80.77
+Client_42,Fashion,Twitter,Reel/Video,Behind the Scenes,Tuesday,09:00,23986,26868,1973,170,114,421,15624,146.55,1150,28,365.66,24872.34,75.11
+Client_9,Food,Instagram,Carousel,Product Promo,Thursday,10:00,17706,22226,1648,101,160,396,0,0.0,329,11,0.0,5062.55,87.58
+Client_13,Real Estate,Twitter,Reel/Video,Educational,Tuesday,20:00,22666,31511,2242,261,203,470,15349,87.4,369,14,486.53,12059.35,94.26
+Client_37,Finance,Twitter,Reel/Video,Product Promo,Tuesday,13:00,48660,61613,2409,314,181,535,26238,151.78,2432,94,0.0,112791.91,47.54
+Client_4,Food,Instagram,Text/Thread,Product Promo,Friday,10:00,4561,5947,216,29,21,49,0,0.0,78,3,0.0,2561.17,46.46
+Client_20,Fashion,Facebook,Carousel,Product Promo,Friday,18:00,15470,18514,1187,100,135,331,0,0.0,678,13,0.0,4715.38,76.23
+Client_14,Fashion,LinkedIn,Carousel,Meme/Trend,Friday,18:00,5592,7256,434,47,45,92,0,0.0,240,2,571.7,2404.66,74.35
+Client_22,Real Estate,Instagram,Text/Thread,Educational,Wednesday,21:00,4099,5179,292,23,12,76,0,0.0,107,3,136.94,2220.92,66.14
+Client_27,Food,Facebook,Single Image,Educational,Sunday,22:00,7278,8291,361,38,18,69,0,0.0,150,2,77.83,2858.0,44.92
+Client_14,Healthcare,LinkedIn,Single Image,Behind the Scenes,Monday,08:00,4696,6181,165,10,19,31,0,0.0,212,6,569.88,5142.47,32.23
+Client_24,Healthcare,Facebook,Text/Thread,Product Promo,Thursday,08:00,4104,5600,296,28,21,79,0,0.0,111,5,0.0,5965.07,69.5
+Client_22,Healthcare,LinkedIn,Single Image,Behind the Scenes,Sunday,10:00,4107,4873,209,19,15,55,0,0.0,143,4,586.3,2848.3,48.81
+Client_40,Healthcare,LinkedIn,Text/Thread,Behind the Scenes,Friday,13:00,1727,1920,39,4,3,7,0,0.0,27,1,230.38,996.99,20.65
+Client_50,Food,Twitter,Single Image,Educational,Saturday,08:00,9996,13441,494,57,58,107,0,0.0,418,16,378.3,8723.03,48.19
+Client_27,Healthcare,Twitter,Carousel,Educational,Thursday,16:00,19434,25044,1352,181,47,319,0,0.0,218,10,154.93,7733.5,65.74
+Client_47,Real Estate,Twitter,Reel/Video,Behind the Scenes,Friday,15:00,29115,33232,1065,87,91,218,16420,73.26,1353,32,0.0,34516.13,33.76
+Client_36,Finance,LinkedIn,Carousel,Behind the Scenes,Wednesday,09:00,9591,12155,364,53,18,57,0,0.0,175,6,0.0,4942.47,34.51
+Client_14,Finance,Twitter,Text/Thread,Educational,Sunday,16:00,9154,12690,772,61,37,187,0,0.0,218,6,0.0,7029.24,77.68
+Client_50,Fashion,Facebook,Single Image,Educational,Monday,16:00,6056,6860,480,35,12,134,0,0.0,115,2,277.32,2265.13,73.43
+Client_3,Real Estate,LinkedIn,Text/Thread,Educational,Thursday,22:00,4555,6288,411,40,16,120,0,0.0,104,3,408.76,1505.66,86.69
+Client_42,Food,LinkedIn,Reel/Video,Meme/Trend,Tuesday,21:00,11886,15884,414,51,44,65,6532,37.09,405,19,0.0,10828.67,32.49
+Client_49,Fashion,Twitter,Single Image,Educational,Tuesday,17:00,4840,6498,224,27,19,54,0,0.0,51,1,0.0,938.12,45.03
+Client_49,Healthcare,Twitter,Text/Thread,Behind the Scenes,Wednesday,12:00,2028,2430,105,6,12,20,0,0.0,96,0,0.0,0.0,47.44
+Client_41,Real Estate,Instagram,Single Image,Behind the Scenes,Wednesday,17:00,8385,10127,326,38,21,43,0,0.0,313,14,0.0,15363.28,34.34
+Client_6,Fashion,LinkedIn,Carousel,Meme/Trend,Friday,19:00,2751,3420,155,23,8,37,0,0.0,127,5,469.02,5422.22,54.53
+Client_33,Healthcare,Facebook,Reel/Video,Meme/Trend,Sunday,08:00,16910,19170,1459,204,58,302,8614,95.49,467,17,0.0,5409.81,80.48
+Client_23,Healthcare,Twitter,Carousel,Product Promo,Friday,08:00,17685,21657,1151,121,100,186,0,0.0,192,0,460.19,0.0,59.27
+Client_25,Tech,Instagram,Text/Thread,Meme/Trend,Monday,18:00,7938,9415,273,17,22,67,0,0.0,385,9,0.0,7047.88,32.12
+Client_47,Tech,LinkedIn,Single Image,Meme/Trend,Friday,14:00,2744,3165,172,17,15,24,0,0.0,27,0,0.0,0.0,55.9
+Client_29,Food,LinkedIn,Carousel,Product Promo,Tuesday,19:00,2603,3133,109,15,10,13,0,0.0,110,2,182.37,574.96,37.99
+Client_50,Food,Instagram,Text/Thread,Behind the Scenes,Tuesday,12:00,6134,7178,229,31,5,45,0,0.0,132,5,0.0,4753.59,34.0
+Client_23,Food,LinkedIn,Carousel,Meme/Trend,Sunday,16:00,5488,6531,136,19,14,38,0,0.0,192,5,0.0,1304.75,25.37
+Client_36,Food,Facebook,Text/Thread,Meme/Trend,Thursday,16:00,8721,9983,437,54,29,117,0,0.0,192,7,0.0,9724.14,49.14
+Client_5,Fashion,LinkedIn,Text/Thread,Educational,Sunday,20:00,4017,4725,186,10,12,32,0,0.0,126,5,197.65,5378.87,40.19
+Client_45,Fashion,LinkedIn,Text/Thread,Educational,Thursday,22:00,1242,1690,57,8,1,16,0,0.0,60,0,0.0,0.0,44.41
+Client_21,Finance,LinkedIn,Single Image,Educational,Wednesday,13:00,4429,5377,277,23,12,56,0,0.0,132,1,0.0,1190.12,55.9
+Client_17,Healthcare,Twitter,Reel/Video,Meme/Trend,Saturday,18:00,32403,44042,2569,132,193,556,27130,153.22,578,11,324.62,11560.89,71.63
+Client_43,Fashion,Twitter,Text/Thread,Product Promo,Sunday,08:00,2757,3638,132,8,9,18,0,0.0,125,6,338.17,7744.73,40.75
+Client_2,Real Estate,Twitter,Carousel,Product Promo,Friday,16:00,19820,23178,1517,77,107,264,0,0.0,688,25,0.0,26426.74,66.7
+Client_17,Tech,Twitter,Reel/Video,Behind the Scenes,Wednesday,20:00,16374,20612,687,101,14,180,12412,131.76,759,10,338.41,5132.59,40.35
+Client_4,Finance,Twitter,Reel/Video,Product Promo,Saturday,10:00,11678,16206,662,49,59,105,10508,37.42,580,20,101.43,13860.86,50.41
+Client_5,Food,Instagram,Text/Thread,Behind the Scenes,Friday,17:00,4242,5486,197,29,23,54,0,0.0,198,3,0.0,1657.27,48.05
+Client_35,Finance,Instagram,Carousel,Behind the Scenes,Thursday,20:00,9636,10644,352,22,35,92,0,0.0,454,9,361.68,11738.48,34.98
+Client_18,Healthcare,LinkedIn,Reel/Video,Meme/Trend,Thursday,11:00,21913,29004,1044,62,45,120,16867,147.52,741,36,0.0,8586.48,39.02
+Client_46,Food,Facebook,Text/Thread,Educational,Saturday,14:00,7668,8862,512,45,49,81,0,0.0,152,1,0.0,400.49,60.27
+Client_6,Tech,Facebook,Single Image,Behind the Scenes,Friday,09:00,4157,4686,396,37,38,47,0,0.0,56,1,0.0,334.28,83.83
+Client_18,Tech,Facebook,Text/Thread,Meme/Trend,Tuesday,09:00,6915,8211,352,20,38,98,0,0.0,339,11,426.92,4623.87,49.42
+Client_26,Finance,LinkedIn,Text/Thread,Behind the Scenes,Sunday,17:00,1846,2263,108,6,4,16,0,0.0,64,0,301.82,0.0,48.83
+Client_21,Food,Twitter,Single Image,Behind the Scenes,Saturday,19:00,4627,5554,394,53,46,50,0,0.0,105,5,313.46,2154.64,78.95
+Client_29,Finance,Twitter,Carousel,Behind the Scenes,Sunday,19:00,14555,17652,1241,110,38,264,0,0.0,490,15,574.15,12001.63,76.4
+Client_35,Real Estate,Instagram,Text/Thread,Meme/Trend,Friday,08:00,6450,8061,455,33,39,110,0,0.0,268,3,0.0,2870.75,66.44
+Client_7,Tech,Facebook,Reel/Video,Behind the Scenes,Tuesday,16:00,28047,37321,2036,174,172,221,25941,242.92,728,29,0.0,9794.11,62.43
+Client_6,Finance,LinkedIn,Text/Thread,Product Promo,Sunday,19:00,3296,4012,269,29,18,45,0,0.0,36,0,0.0,0.0,73.68
+Client_22,Finance,LinkedIn,Single Image,Product Promo,Saturday,20:00,4196,5047,347,35,19,41,0,0.0,163,4,215.15,5012.97,70.86
+Client_48,Healthcare,LinkedIn,Carousel,Educational,Thursday,17:00,9348,10772,306,32,35,44,0,0.0,244,4,0.0,2857.03,30.01
+Client_43,Tech,Twitter,Text/Thread,Meme/Trend,Friday,18:00,2306,3024,84,10,8,9,0,0.0,32,1,251.19,456.2,32.38
+Client_8,Healthcare,Facebook,Text/Thread,Educational,Wednesday,19:00,7776,9469,226,19,14,30,0,0.0,287,12,419.66,7285.7,25.0
+Client_21,Food,LinkedIn,Text/Thread,Meme/Trend,Friday,08:00,3432,4389,226,20,15,46,0,0.0,160,7,355.2,5855.74,60.18
+Client_3,Food,Facebook,Reel/Video,Behind the Scenes,Tuesday,16:00,19474,22219,1659,242,117,330,13451,91.72,848,25,360.97,30866.13,81.11
+Client_49,Food,Facebook,Carousel,Product Promo,Sunday,19:00,12526,15904,1024,101,72,219,0,0.0,259,8,0.0,7237.25,76.05
+Client_16,Food,Twitter,Carousel,Educational,Sunday,19:00,13901,15718,1201,150,59,360,0,0.0,389,9,291.49,13429.3,85.66
+Client_18,Fashion,Facebook,Text/Thread,Product Promo,Tuesday,20:00,6575,8447,544,71,54,116,0,0.0,205,6,228.01,6691.62,80.32
+Client_25,Finance,Twitter,Reel/Video,Meme/Trend,Monday,18:00,15530,21122,468,63,21,113,13698,139.46,575,17,0.0,17274.66,28.81
+Client_23,Healthcare,Instagram,Text/Thread,Product Promo,Sunday,16:00,5413,7171,409,56,26,80,0,0.0,180,8,452.01,6367.87,70.96
+Client_49,Food,Twitter,Carousel,Product Promo,Monday,09:00,8748,11787,521,42,25,109,0,0.0,133,5,0.0,6812.01,53.6
+Client_24,Tech,Twitter,Reel/Video,Behind the Scenes,Monday,13:00,41968,57866,1369,130,163,254,40431,469.78,1900,41,0.0,13175.02,30.71
+Client_45,Food,LinkedIn,Reel/Video,Behind the Scenes,Sunday,09:00,21281,27403,1661,208,104,196,11743,56.99,279,9,0.0,1908.66,68.57
+Client_37,Food,Twitter,Carousel,Product Promo,Friday,18:00,18545,20793,939,115,28,152,0,0.0,838,12,402.87,12963.34,44.76
+Client_23,Finance,LinkedIn,Text/Thread,Meme/Trend,Wednesday,20:00,831,1094,58,3,3,13,0,0.0,36,0,127.01,0.0,62.33
+Client_39,Finance,LinkedIn,Carousel,Educational,Saturday,14:00,3499,4525,139,15,12,21,0,0.0,166,1,0.0,467.08,35.95
+Client_44,Fashion,Facebook,Reel/Video,Educational,Sunday,15:00,17994,22464,522,52,41,107,15574,192.69,852,13,0.0,8775.47,26.99
+Client_35,Healthcare,Instagram,Reel/Video,Educational,Wednesday,09:00,38021,42593,1557,84,40,401,23510,208.98,1142,30,0.0,9214.68,36.84
+Client_16,Healthcare,Facebook,Reel/Video,Product Promo,Tuesday,09:00,40303,55468,3947,258,207,857,34887,317.32,1439,32,0.0,36766.27,87.95
+Client_47,Food,Twitter,Reel/Video,Behind the Scenes,Tuesday,13:00,13304,17078,324,37,27,43,6896,28.35,139,4,0.0,3519.63,21.79
+Client_37,Real Estate,LinkedIn,Single Image,Educational,Wednesday,10:00,2381,3252,194,10,19,29,0,0.0,29,1,322.88,864.02,71.2
+Client_46,Healthcare,Facebook,Reel/Video,Meme/Trend,Tuesday,13:00,49353,64269,1442,178,29,391,25944,83.66,1212,56,562.14,73624.92,27.81
+Client_19,Real Estate,LinkedIn,Text/Thread,Behind the Scenes,Wednesday,09:00,1145,1369,98,10,3,22,0,0.0,13,0,574.74,0.0,78.14
+Client_35,Finance,Twitter,Reel/Video,Behind the Scenes,Saturday,21:00,33938,39374,2209,177,181,425,22738,172.23,1388,0,132.81,0.0,59.31
+Client_3,Tech,Instagram,Single Image,Educational,Sunday,16:00,8280,10993,414,51,21,58,0,0.0,408,10,584.91,3850.86,44.2
+Client_9,Food,Twitter,Single Image,Educational,Wednesday,12:00,2636,3670,70,4,2,18,0,0.0,34,1,0.0,1061.18,23.99
+Client_27,Real Estate,Facebook,Text/Thread,Product Promo,Friday,13:00,4696,6337,216,20,9,62,0,0.0,72,2,135.48,827.37,43.98
+Client_16,Finance,LinkedIn,Text/Thread,Behind the Scenes,Thursday,16:00,849,1051,74,4,7,11,0,0.0,32,1,509.76,626.13,76.07
+Client_50,Finance,Instagram,Single Image,Educational,Tuesday,11:00,5737,7722,194,28,20,40,0,0.0,183,0,492.14,0.0,33.07
+Client_6,Real Estate,Twitter,Single Image,Behind the Scenes,Monday,08:00,1854,2389,132,14,6,34,0,0.0,20,0,0.0,0.0,67.49
+Client_3,Fashion,Twitter,Reel/Video,Educational,Saturday,12:00,34548,47580,1888,231,131,333,25122,156.23,1600,33,0.0,44498.88,50.3
+Client_35,Healthcare,Twitter,Text/Thread,Meme/Trend,Wednesday,22:00,6855,8525,185,16,11,42,0,0.0,287,5,594.17,6082.45,24.93
+Client_15,Finance,Facebook,Text/Thread,Educational,Monday,11:00,8392,9683,381,27,41,97,0,0.0,103,5,0.0,5984.47,43.77
+Client_12,Healthcare,LinkedIn,Single Image,Educational,Tuesday,17:00,3764,5062,351,19,41,50,0,0.0,165,6,0.0,8494.61,82.39
+Client_12,Healthcare,Facebook,Single Image,Meme/Trend,Monday,09:00,6249,6926,475,68,36,100,0,0.0,109,5,0.0,4523.81,73.1
+Client_10,Healthcare,Instagram,Carousel,Educational,Sunday,09:00,10172,11856,631,31,70,88,0,0.0,154,5,0.0,1387.11,54.23
+Client_12,Finance,Facebook,Reel/Video,Behind the Scenes,Tuesday,18:00,48559,63678,3543,384,190,582,44113,436.62,1334,47,0.0,49064.91,65.1
+Client_40,Finance,LinkedIn,Text/Thread,Educational,Saturday,17:00,3267,4313,142,9,2,34,0,0.0,107,4,150.14,2454.73,38.51
+Client_17,Fashion,Instagram,Text/Thread,Educational,Tuesday,19:00,5931,7113,155,13,8,35,0,0.0,287,12,0.0,9367.43,23.93
+Client_25,Finance,Instagram,Single Image,Product Promo,Sunday,15:00,4510,6025,350,19,22,64,0,0.0,75,1,0.0,656.6,67.87
+Client_5,Food,LinkedIn,Carousel,Product Promo,Wednesday,17:00,2601,2918,228,18,11,66,0,0.0,33,0,0.0,0.0,83.54
+Client_20,Food,Twitter,Reel/Video,Educational,Monday,08:00,22688,31371,753,104,26,90,14482,66.98,859,33,0.0,34939.65,28.85
+Client_8,Fashion,Twitter,Text/Thread,Behind the Scenes,Sunday,14:00,9958,11116,202,11,20,45,0,0.0,290,4,143.96,2317.42,18.78
+Client_15,Real Estate,Twitter,Text/Thread,Behind the Scenes,Friday,08:00,5389,6356,384,34,21,67,0,0.0,94,1,0.0,804.58,63.17
+Client_16,Tech,LinkedIn,Reel/Video,Meme/Trend,Wednesday,09:00,6163,8014,521,47,49,75,3352,21.93,190,27,0.0,25502.27,75.54
+Client_44,Healthcare,Twitter,Reel/Video,Meme/Trend,Tuesday,21:00,10197,12964,625,66,73,80,8877,63.41,489,8,494.65,2912.33,55.68
+Client_1,Finance,LinkedIn,Single Image,Meme/Trend,Monday,14:00,4062,5578,378,21,22,67,0,0.0,93,1,0.0,1392.31,80.82
+Client_17,Healthcare,LinkedIn,Carousel,Meme/Trend,Saturday,15:00,3465,4422,279,40,31,59,0,0.0,48,1,0.0,1341.26,79.41
+Client_2,Fashion,Twitter,Reel/Video,Behind the Scenes,Sunday,20:00,25087,29668,790,87,70,85,19784,118.72,489,19,0.0,25956.67,27.67
+Client_27,Finance,Facebook,Single Image,Product Promo,Tuesday,15:00,7287,9858,646,76,75,94,0,0.0,160,6,0.0,3301.48,82.26
+Client_34,Real Estate,LinkedIn,Text/Thread,Product Promo,Tuesday,11:00,4900,6102,300,26,7,77,0,0.0,61,2,0.0,752.69,56.29
+Client_31,Fashion,LinkedIn,Reel/Video,Behind the Scenes,Wednesday,10:00,18924,21004,455,39,18,79,11326,75.17,887,33,254.86,32084.47,21.01
+Client_31,Finance,Facebook,Reel/Video,Educational,Saturday,10:00,30666,33985,735,99,72,105,15850,78.72,560,20,525.55,29145.6,22.18
+Client_30,Finance,Instagram,Carousel,Behind the Scenes,Saturday,16:00,16589,21275,1583,191,143,245,0,0.0,760,33,0.0,17410.74,87.67
+Client_18,Tech,Twitter,Reel/Video,Behind the Scenes,Saturday,19:00,25708,32223,1876,252,107,430,18776,106.64,368,4,0.0,4131.09,69.74
+Client_17,Fashion,Facebook,Carousel,Meme/Trend,Thursday,14:00,14986,18810,587,32,62,153,0,0.0,392,8,446.71,8416.17,37.44
+Client_7,Finance,Instagram,Carousel,Meme/Trend,Tuesday,19:00,5659,7458,213,22,20,59,0,0.0,208,6,512.35,8036.66,37.33
+Client_19,Real Estate,Facebook,Carousel,Meme/Trend,Sunday,09:00,7811,10700,565,40,23,154,0,0.0,209,9,0.0,4848.54,67.35
+Client_37,Real Estate,Twitter,Reel/Video,Meme/Trend,Tuesday,13:00,16546,21097,1580,90,172,316,13929,90.38,362,4,125.55,1841.54,87.74
+Client_28,Food,LinkedIn,Reel/Video,Meme/Trend,Thursday,08:00,22377,26847,2213,180,57,421,12425,127.96,739,12,121.17,9165.9,86.31
+Client_7,Real Estate,Instagram,Carousel,Meme/Trend,Friday,17:00,18822,22810,397,32,41,54,0,0.0,697,24,174.45,32161.94,18.73
+Client_13,Tech,Facebook,Carousel,Educational,Sunday,14:00,13338,17968,584,46,54,128,0,0.0,313,14,238.5,19205.18,40.95
+Client_40,Fashion,Instagram,Carousel,Product Promo,Friday,08:00,16411,21632,500,61,39,66,0,0.0,404,14,256.36,14453.84,27.3
+Client_9,Tech,Instagram,Reel/Video,Meme/Trend,Sunday,22:00,12911,16873,688,60,51,134,7524,71.75,454,10,414.37,5509.7,48.61
+Client_31,Finance,Instagram,Reel/Video,Behind the Scenes,Tuesday,08:00,11734,13308,334,23,13,50,7411,35.12,447,9,351.48,12451.17,24.08
+Client_4,Tech,Instagram,Reel/Video,Product Promo,Sunday,10:00,28227,38122,2075,134,60,419,23523,88.51,571,10,0.0,5433.63,64.06
+Client_18,Finance,Instagram,Single Image,Product Promo,Wednesday,21:00,9680,12975,435,53,12,109,0,0.0,114,5,230.76,6814.43,42.32
+Client_11,Tech,Facebook,Carousel,Product Promo,Thursday,22:00,7976,9732,773,59,45,208,0,0.0,334,12,112.18,13260.25,91.51
+Client_8,Fashion,Twitter,Text/Thread,Meme/Trend,Thursday,08:00,2959,3797,243,27,25,67,0,0.0,115,5,0.0,6982.59,82.3
+Client_45,Real Estate,Instagram,Single Image,Product Promo,Thursday,18:00,6759,8072,516,60,49,111,0,0.0,220,10,0.0,8748.3,73.25
+Client_11,Finance,LinkedIn,Text/Thread,Product Promo,Sunday,15:00,3847,4997,274,17,28,76,0,0.0,132,1,328.06,810.08,69.07
+Client_32,Finance,Facebook,Carousel,Meme/Trend,Wednesday,09:00,7385,10272,177,12,14,31,0,0.0,143,4,0.0,1257.7,21.32
+Client_24,Tech,Twitter,Reel/Video,Product Promo,Sunday,11:00,21111,25777,482,50,49,124,17759,159.41,962,31,0.0,44499.31,22.47
+Client_19,Healthcare,Twitter,Single Image,Behind the Scenes,Saturday,09:00,5736,7630,390,47,21,74,0,0.0,79,2,237.75,2557.7,62.39
+Client_13,Food,Instagram,Carousel,Behind the Scenes,Monday,20:00,6802,7768,526,64,16,116,0,0.0,119,5,0.0,2401.33,71.41
+Client_33,Real Estate,Twitter,Reel/Video,Educational,Saturday,17:00,18155,24531,1218,154,79,282,16849,68.86,543,16,354.27,12202.46,64.22
+Client_29,Tech,LinkedIn,Carousel,Educational,Tuesday,14:00,6560,7978,446,61,31,78,0,0.0,322,44,200.48,63917.55,63.17
+Client_33,Real Estate,Facebook,Single Image,Behind the Scenes,Saturday,09:00,7616,10061,489,35,20,118,0,0.0,285,13,589.73,13586.46,58.47
+Client_43,Healthcare,Facebook,Text/Thread,Product Promo,Tuesday,12:00,6534,8305,479,43,45,128,0,0.0,140,6,337.5,1397.12,71.56
+Client_15,Real Estate,LinkedIn,Single Image,Meme/Trend,Tuesday,16:00,2530,2973,220,26,10,55,0,0.0,28,1,388.86,1078.18,82.69
+Client_41,Food,Facebook,Reel/Video,Behind the Scenes,Sunday,17:00,40306,49022,3890,574,199,818,19799,103.38,1403,57,0.0,72901.78,91.48
+Client_9,Finance,LinkedIn,Carousel,Educational,Friday,21:00,2631,3248,259,14,30,63,0,0.0,38,0,0.0,0.0,93.58
+Client_46,Finance,Facebook,Reel/Video,Behind the Scenes,Friday,11:00,41065,50916,3901,210,440,855,32183,285.07,1795,39,0.0,11495.06,88.56
+Client_49,Healthcare,LinkedIn,Reel/Video,Product Promo,Monday,18:00,17599,20200,1116,100,61,308,12099,72.55,382,18,0.0,26921.17,60.59
+Client_34,Fashion,Facebook,Text/Thread,Behind the Scenes,Friday,20:00,3049,4181,210,23,24,49,0,0.0,69,3,262.23,2706.93,67.51
+Client_14,Tech,Twitter,Text/Thread,Meme/Trend,Sunday,09:00,6423,7636,463,37,13,55,0,0.0,313,12,394.81,5688.19,59.49
+Client_15,Real Estate,LinkedIn,Text/Thread,Behind the Scenes,Thursday,14:00,2774,3731,71,8,1,17,0,0.0,31,0,486.82,0.0,23.52
+Client_7,Food,Twitter,Text/Thread,Behind the Scenes,Sunday,18:00,4108,4908,210,12,4,51,0,0.0,51,2,435.49,588.73,45.36
+Client_10,Finance,Facebook,Reel/Video,Behind the Scenes,Saturday,22:00,39855,52990,2192,196,188,426,29676,121.78,1021,42,0.0,60823.33,50.67
+Client_42,Healthcare,Facebook,Reel/Video,Educational,Tuesday,10:00,17158,23376,537,29,41,96,13190,47.56,315,12,0.0,5703.1,27.56
+Client_47,Fashion,LinkedIn,Single Image,Meme/Trend,Wednesday,13:00,4200,4764,309,32,7,77,0,0.0,208,6,209.86,1725.43,68.07
+Client_28,Tech,LinkedIn,Carousel,Educational,Monday,13:00,4085,4842,104,7,7,17,0,0.0,148,15,361.05,10107.62,22.23
+Client_32,Real Estate,LinkedIn,Carousel,Product Promo,Tuesday,18:00,7437,9831,408,54,13,100,0,0.0,335,9,0.0,10864.77,52.01
+Client_14,Fashion,Instagram,Single Image,Product Promo,Friday,12:00,3255,4450,116,14,9,28,0,0.0,148,6,496.95,5715.43,34.51
+Client_43,Finance,Twitter,Carousel,Educational,Sunday,20:00,6154,7494,561,61,59,71,0,0.0,184,2,0.0,1705.63,82.2
+Client_24,Food,LinkedIn,Carousel,Educational,Monday,18:00,4749,5450,310,33,33,40,0,0.0,186,8,170.35,6671.48,58.93
+Client_17,Food,LinkedIn,Single Image,Educational,Thursday,18:00,3647,4525,205,11,24,33,0,0.0,139,4,0.0,5141.34,50.36
+Client_31,Healthcare,Twitter,Single Image,Product Promo,Friday,22:00,7197,9327,624,63,35,175,0,0.0,220,5,0.0,4164.6,83.84
+Client_44,Fashion,LinkedIn,Text/Thread,Meme/Trend,Thursday,11:00,1324,1547,80,6,2,10,0,0.0,45,1,278.04,629.29,49.79
+Client_39,Tech,LinkedIn,Text/Thread,Product Promo,Saturday,19:00,3269,3834,98,10,3,19,0,0.0,149,4,192.04,1736.2,26.75
+Client_44,Fashion,Facebook,Reel/Video,Behind the Scenes,Thursday,17:00,12557,15504,1248,170,46,332,8996,94.49,537,9,0.0,3762.34,96.22
+Client_35,Food,Instagram,Carousel,Product Promo,Monday,15:00,10592,12876,303,21,32,60,0,0.0,283,4,147.58,5488.36,26.42
+Client_6,Real Estate,LinkedIn,Reel/Video,Behind the Scenes,Friday,22:00,13241,17144,817,71,19,168,8037,85.01,550,13,284.02,6901.35,54.62
+Client_7,Fashion,Twitter,Single Image,Educational,Thursday,18:00,3200,3525,254,12,18,51,0,0.0,80,1,0.0,731.5,70.43
+Client_36,Healthcare,Facebook,Single Image,Meme/Trend,Wednesday,12:00,3961,4860,195,15,17,48,0,0.0,105,4,0.0,1729.34,46.71
+Client_36,Real Estate,Facebook,Text/Thread,Product Promo,Tuesday,14:00,5973,6817,532,32,22,136,0,0.0,286,4,0.0,4887.62,81.32
+Client_39,Fashion,Instagram,Reel/Video,Product Promo,Sunday,21:00,21969,27274,1494,87,69,260,15892,156.08,1037,26,0.0,29252.28,58.49
+Client_42,Food,LinkedIn,Text/Thread,Product Promo,Tuesday,09:00,1934,2133,170,24,12,23,0,0.0,79,2,388.35,2152.46,79.66
+Client_18,Finance,Facebook,Text/Thread,Educational,Friday,11:00,1956,2544,102,7,2,24,0,0.0,91,2,0.0,1303.44,46.43
+Client_37,Healthcare,Twitter,Text/Thread,Behind the Scenes,Saturday,15:00,9352,10300,317,31,24,63,0,0.0,220,3,0.0,4016.84,31.29
+Client_45,Fashion,Twitter,Text/Thread,Educational,Sunday,13:00,6699,8891,649,62,42,141,0,0.0,74,1,260.47,1225.25,89.78
+Client_18,Healthcare,Twitter,Single Image,Educational,Saturday,18:00,7944,10014,604,46,29,108,0,0.0,317,7,312.11,4617.2,66.65
+Client_43,Real Estate,LinkedIn,Text/Thread,Meme/Trend,Friday,08:00,2746,3185,216,29,8,30,0,0.0,54,1,478.42,355.84,69.33
+Client_49,Finance,Instagram,Text/Thread,Educational,Monday,16:00,5911,7602,351,52,38,96,0,0.0,175,8,0.0,5737.95,61.12
+Client_1,Healthcare,Twitter,Text/Thread,Educational,Thursday,17:00,4987,5534,238,32,23,45,0,0.0,73,2,0.0,2191.95,45.59
+Client_27,Finance,Instagram,Single Image,Behind the Scenes,Wednesday,21:00,7015,9006,286,29,12,55,0,0.0,242,5,0.0,3755.63,36.63
+Client_13,Food,Twitter,Single Image,Educational,Sunday,19:00,2218,2559,67,7,2,8,0,0.0,46,0,0.0,0.0,25.48
+Client_37,Tech,LinkedIn,Text/Thread,Product Promo,Thursday,09:00,2748,3168,164,24,17,33,0,0.0,106,12,0.0,6315.19,58.26
+Client_39,Fashion,LinkedIn,Reel/Video,Educational,Friday,17:00,7367,9902,428,48,27,71,5033,41.4,348,7,276.47,4594.92,52.42
+Client_27,Finance,LinkedIn,Single Image,Meme/Trend,Sunday,22:00,2777,3325,168,21,10,19,0,0.0,95,2,527.54,2065.51,52.81
+Client_12,Fashion,Instagram,Reel/Video,Product Promo,Tuesday,19:00,29830,35888,1344,154,122,297,18612,212.33,1230,58,0.0,42814.78,43.23
+Client_7,Real Estate,LinkedIn,Single Image,Behind the Scenes,Friday,10:00,1022,1339,26,1,0,2,0,0.0,46,1,474.01,881.18,19.09
+Client_21,Finance,Instagram,Text/Thread,Meme/Trend,Thursday,21:00,7893,9225,623,58,20,127,0,0.0,132,1,0.0,1318.48,70.57
+Client_31,Fashion,Facebook,Text/Thread,Educational,Sunday,09:00,2693,3745,204,13,16,46,0,0.0,95,3,0.0,4144.8,69.7
+Client_20,Finance,Twitter,Single Image,Product Promo,Sunday,14:00,4436,5428,143,7,10,35,0,0.0,68,1,428.27,839.51,29.57
+Client_6,Tech,Facebook,Carousel,Meme/Trend,Saturday,11:00,13754,17391,482,66,30,72,0,0.0,530,18,0.0,8761.86,31.79
+Client_40,Real Estate,Facebook,Single Image,Meme/Trend,Tuesday,13:00,6895,9121,584,53,61,79,0,0.0,148,5,0.0,2768.87,75.81
+Client_20,Tech,Instagram,Carousel,Meme/Trend,Wednesday,15:00,8354,11619,181,26,8,22,0,0.0,230,2,132.88,1683.31,19.08
+Client_1,Tech,Instagram,Single Image,Product Promo,Sunday,19:00,1225,1657,117,6,11,13,0,0.0,35,0,0.0,0.0,80.73
+Client_20,Food,LinkedIn,Text/Thread,Behind the Scenes,Tuesday,18:00,2946,3459,293,20,27,34,0,0.0,107,1,0.0,1085.88,85.4
+Client_26,Finance,Instagram,Reel/Video,Educational,Monday,08:00,42352,52701,1859,159,46,433,36468,184.96,1159,12,0.0,11521.27,39.66
+Client_7,Finance,Twitter,Carousel,Educational,Thursday,11:00,19619,26117,782,78,69,131,0,0.0,957,38,82.88,39442.0,36.35
+Client_32,Food,Facebook,Single Image,Educational,Friday,10:00,8022,10588,174,15,16,26,0,0.0,92,3,0.0,2716.66,19.37
+Client_30,Real Estate,Facebook,Single Image,Product Promo,Sunday,18:00,6600,8187,590,64,62,77,0,0.0,206,5,0.0,4520.44,80.83
+Client_40,Tech,Twitter,Carousel,Behind the Scenes,Wednesday,14:00,17740,22812,871,97,45,98,0,0.0,863,36,338.24,30485.3,42.13
+Client_34,Tech,Facebook,Reel/Video,Behind the Scenes,Monday,13:00,37643,47315,953,127,31,261,21794,163.38,525,17,0.0,17940.06,24.52
+Client_46,Tech,LinkedIn,Reel/Video,Product Promo,Sunday,17:00,9503,13105,348,34,37,40,8391,28.26,307,43,0.0,54551.28,32.49
+Client_36,Real Estate,Facebook,Reel/Video,Meme/Trend,Saturday,09:00,47410,53152,2100,303,243,250,32824,260.84,833,25,363.52,35793.86,41.09
+Client_21,Real Estate,Facebook,Text/Thread,Behind the Scenes,Sunday,13:00,8679,11278,786,52,29,141,0,0.0,203,3,0.0,4240.73,78.13
+Client_26,Real Estate,Twitter,Text/Thread,Product Promo,Saturday,08:00,9208,11022,361,37,20,75,0,0.0,366,8,0.0,6254.0,36.02
+Client_17,Healthcare,Facebook,Reel/Video,Behind the Scenes,Friday,11:00,28589,32606,2608,132,308,372,16122,165.71,1364,58,101.86,46311.88,80.48
+Client_37,Finance,LinkedIn,Single Image,Meme/Trend,Monday,20:00,1034,1165,53,7,4,12,0,0.0,43,0,377.38,0.0,49.45
+Client_34,Finance,Instagram,Single Image,Product Promo,Wednesday,16:00,4444,6061,243,34,7,61,0,0.0,177,7,398.64,7152.96,52.23
+Client_9,Healthcare,LinkedIn,Single Image,Behind the Scenes,Monday,15:00,1030,1348,33,3,3,9,0,0.0,41,1,172.15,576.72,31.35
+Client_16,Finance,Instagram,Text/Thread,Product Promo,Wednesday,20:00,3327,3744,200,25,6,25,0,0.0,107,3,358.64,4488.61,51.76
+Client_29,Real Estate,Twitter,Single Image,Educational,Thursday,08:00,4420,6087,120,14,7,20,0,0.0,100,3,473.32,1260.1,24.5
+Client_45,Real Estate,LinkedIn,Carousel,Product Promo,Wednesday,15:00,9916,12019,799,108,24,88,0,0.0,475,22,0.0,4792.77,69.13
+Client_17,Finance,Twitter,Reel/Video,Educational,Monday,12:00,10301,11977,649,45,46,98,6526,64.44,161,6,257.13,8267.11,54.73
+Client_15,Tech,LinkedIn,Single Image,Meme/Trend,Friday,19:00,803,995,76,4,6,17,0,0.0,37,2,60.49,2655.27,86.29
+Client_48,Food,Instagram,Single Image,Educational,Monday,13:00,4170,5671,260,17,18,49,0,0.0,196,2,557.25,1192.81,55.5
+Client_22,Real Estate,Facebook,Single Image,Meme/Trend,Saturday,10:00,1699,2022,169,24,8,18,0,0.0,34,0,569.28,0.0,86.71
+Client_9,Healthcare,Instagram,Text/Thread,Educational,Saturday,10:00,6088,8451,420,47,17,62,0,0.0,98,4,0.0,3135.68,60.33
+Client_8,Finance,LinkedIn,Carousel,Educational,Wednesday,21:00,7165,9361,658,92,41,185,0,0.0,292,10,224.62,9245.42,91.64
+Client_40,Finance,LinkedIn,Reel/Video,Behind the Scenes,Friday,17:00,5095,6949,270,24,17,77,4643,55.02,106,4,122.35,936.23,51.23
+Client_25,Fashion,LinkedIn,Carousel,Meme/Trend,Thursday,10:00,7746,10117,377,44,25,75,0,0.0,264,10,0.0,4391.69,45.25
+Client_40,Fashion,LinkedIn,Carousel,Meme/Trend,Saturday,13:00,2990,3317,242,12,11,44,0,0.0,118,5,86.37,7026.17,69.52
+Client_3,Food,Twitter,Carousel,Educational,Friday,16:00,7975,9741,186,22,10,30,0,0.0,274,10,336.36,7870.92,20.92
+Client_4,Healthcare,Twitter,Reel/Video,Educational,Thursday,21:00,16102,19583,1307,191,50,245,13028,134.18,345,5,0.0,4985.37,74.91
+Client_42,Real Estate,Twitter,Reel/Video,Educational,Saturday,19:00,29778,37228,1023,111,111,214,19281,114.19,327,9,535.4,2855.1,32.96
+Client_43,Tech,Instagram,Reel/Video,Educational,Tuesday,21:00,36641,48068,2591,151,235,635,33289,290.56,600,19,472.54,26332.64,66.32
+Client_32,Real Estate,LinkedIn,Carousel,Meme/Trend,Friday,20:00,3408,3801,152,18,17,23,0,0.0,58,0,51.94,0.0,41.45
+Client_36,Fashion,Instagram,Text/Thread,Educational,Monday,10:00,6854,7985,498,47,31,109,0,0.0,70,3,0.0,3017.09,67.23
+Client_39,Real Estate,LinkedIn,Reel/Video,Educational,Thursday,19:00,16546,19933,523,27,40,115,9953,36.13,237,11,419.65,10938.58,28.66
+Client_27,Tech,Facebook,Reel/Video,Educational,Saturday,11:00,10569,14062,484,67,49,121,9182,31.3,304,4,0.0,2511.88,45.89
+Client_37,Healthcare,Instagram,Reel/Video,Behind the Scenes,Tuesday,17:00,48210,63585,3390,504,231,805,43248,534.83,1035,35,0.0,18814.53,68.79
+Client_27,Food,Twitter,Text/Thread,Meme/Trend,Monday,13:00,2895,3886,262,19,12,36,0,0.0,42,1,455.61,469.53,76.45
+Client_40,Tech,Facebook,Carousel,Product Promo,Sunday,10:00,7733,9992,581,43,15,92,0,0.0,247,10,427.21,6437.7,63.59
+Client_27,Finance,LinkedIn,Single Image,Product Promo,Sunday,16:00,2431,3346,141,13,3,17,0,0.0,39,1,0.0,801.21,48.15
+Client_22,Healthcare,Facebook,Single Image,Meme/Trend,Saturday,16:00,8455,10659,309,36,30,85,0,0.0,204,9,0.0,11636.65,36.6
+Client_24,Fashion,LinkedIn,Text/Thread,Meme/Trend,Sunday,12:00,2507,3205,223,27,20,36,0,0.0,28,0,0.0,0.0,82.11
+Client_34,Fashion,LinkedIn,Single Image,Behind the Scenes,Sunday,13:00,1343,1522,111,14,12,20,0,0.0,14,0,154.62,0.0,78.64
+Client_50,Healthcare,LinkedIn,Reel/Video,Behind the Scenes,Monday,17:00,22888,29823,700,85,46,169,16602,46.78,1082,40,233.31,54237.67,29.39
+Client_14,Finance,Facebook,Carousel,Behind the Scenes,Friday,13:00,12806,14857,549,56,53,128,0,0.0,267,4,58.39,4039.31,41.29
+Client_4,Real Estate,Facebook,Carousel,Product Promo,Thursday,14:00,5154,6912,339,22,17,94,0,0.0,162,1,308.9,1078.14,61.61
+Client_6,Healthcare,LinkedIn,Text/Thread,Meme/Trend,Monday,15:00,1204,1452,56,3,5,14,0,0.0,15,0,0.0,0.0,43.58
+Client_21,Food,Facebook,Text/Thread,Meme/Trend,Thursday,08:00,1784,2086,67,9,5,18,0,0.0,45,1,0.0,1225.41,37.33
+Client_35,Tech,Instagram,Text/Thread,Meme/Trend,Thursday,17:00,9096,10964,517,34,50,114,0,0.0,137,1,229.23,1044.29,52.88
+Client_22,Healthcare,Twitter,Carousel,Educational,Tuesday,18:00,12560,14734,410,40,10,58,0,0.0,474,12,0.0,11248.49,27.74
+Client_21,Tech,Instagram,Text/Thread,Meme/Trend,Saturday,18:00,8343,10659,475,50,48,64,0,0.0,402,5,427.03,4876.64,51.36
+Client_44,Fashion,Instagram,Reel/Video,Behind the Scenes,Wednesday,17:00,49974,67220,4546,637,380,454,29846,126.2,1561,39,0.0,17720.3,81.0
+Client_36,Real Estate,Facebook,Text/Thread,Product Promo,Monday,19:00,6596,9199,313,18,6,93,0,0.0,172,2,0.0,562.27,43.86
+Client_36,Finance,Facebook,Reel/Video,Meme/Trend,Sunday,22:00,15801,21484,613,73,36,100,11060,71.75,502,18,0.0,6854.21,35.0
+Client_9,Fashion,Facebook,Text/Thread,Product Promo,Tuesday,18:00,3806,4515,341,21,7,78,0,0.0,59,2,0.0,2934.94,79.01
+Client_47,Real Estate,Twitter,Text/Thread,Educational,Saturday,16:00,1537,1969,83,5,5,17,0,0.0,43,1,283.62,209.66,48.15
+Client_49,Healthcare,Facebook,Text/Thread,Behind the Scenes,Thursday,16:00,6986,8892,158,8,10,27,0,0.0,232,11,128.15,12657.49,19.55
+Client_47,Fashion,Instagram,Reel/Video,Behind the Scenes,Thursday,13:00,39592,49162,3141,458,87,712,31435,182.83,479,11,307.88,9531.08,74.73
+Client_48,Fashion,Facebook,Single Image,Product Promo,Wednesday,15:00,9716,10790,911,113,84,193,0,0.0,121,3,365.07,3159.65,90.08
+Client_24,Healthcare,Instagram,Carousel,Educational,Wednesday,20:00,11971,13444,990,74,80,153,0,0.0,242,9,550.57,10445.92,72.89
+Client_27,Fashion,LinkedIn,Text/Thread,Meme/Trend,Tuesday,18:00,3312,4437,294,24,8,37,0,0.0,156,2,0.0,2357.18,73.73
+Client_48,Fashion,Twitter,Carousel,Educational,Thursday,18:00,7950,10122,694,38,32,183,0,0.0,96,2,0.0,1183.55,80.13
+Client_28,Finance,Twitter,Text/Thread,Behind the Scenes,Wednesday,12:00,8992,10282,805,41,90,152,0,0.0,333,16,103.55,14250.9,81.4
+Client_5,Finance,Facebook,Reel/Video,Product Promo,Thursday,09:00,14780,19159,758,96,71,187,11047,51.62,347,0,222.3,0.0,50.61
+Client_8,Finance,Instagram,Text/Thread,Product Promo,Sunday,17:00,3368,3926,143,9,3,16,0,0.0,160,5,572.77,5147.54,34.16
+Client_28,Real Estate,LinkedIn,Text/Thread,Behind the Scenes,Wednesday,10:00,3827,5086,274,35,10,33,0,0.0,66,1,401.33,1399.5,61.88
+Client_10,Tech,Instagram,Single Image,Meme/Trend,Tuesday,17:00,9173,11143,427,23,49,65,0,0.0,253,7,385.67,3023.82,41.36
+Client_45,Real Estate,Instagram,Text/Thread,Behind the Scenes,Thursday,17:00,5495,6471,125,7,11,31,0,0.0,59,1,563.09,1063.99,21.3
+Client_35,Food,Instagram,Text/Thread,Behind the Scenes,Wednesday,18:00,7002,8618,612,78,60,127,0,0.0,70,3,0.0,1072.69,84.26
+Client_12,Tech,Facebook,Text/Thread,Product Promo,Thursday,18:00,7614,9819,736,43,54,215,0,0.0,100,2,0.0,2084.26,92.59
+Client_32,Real Estate,LinkedIn,Single Image,Meme/Trend,Monday,20:00,3459,4209,98,11,6,27,0,0.0,95,1,156.2,1135.66,27.62
+Client_42,Healthcare,Facebook,Text/Thread,Meme/Trend,Saturday,21:00,1853,2574,157,23,3,26,0,0.0,43,1,0.0,353.64,75.88
+Client_7,Tech,LinkedIn,Carousel,Meme/Trend,Friday,10:00,4573,5080,143,16,9,40,0,0.0,54,5,57.9,5112.3,30.6
+Client_3,Tech,Instagram,Reel/Video,Educational,Wednesday,09:00,38312,47857,3215,231,322,595,30793,379.58,1422,32,226.87,46531.2,76.61
+Client_2,Fashion,Instagram,Single Image,Meme/Trend,Monday,08:00,4769,6329,159,13,5,23,0,0.0,158,2,0.0,2421.92,28.21
+Client_12,Tech,Instagram,Carousel,Product Promo,Friday,10:00,5574,7313,376,29,33,97,0,0.0,161,2,401.9,1760.03,64.57
+Client_4,Real Estate,Twitter,Reel/Video,Educational,Monday,20:00,32677,44046,1440,132,109,199,30655,376.27,1135,50,305.32,50720.18,38.7
+Client_48,Food,LinkedIn,Text/Thread,Product Promo,Friday,10:00,3728,4298,274,14,23,43,0,0.0,102,2,0.0,512.63,63.88
+Client_13,Food,LinkedIn,Reel/Video,Meme/Trend,Tuesday,09:00,20644,25897,529,38,34,114,13614,136.7,948,18,229.37,5894.7,23.3
+Client_13,Tech,Twitter,Text/Thread,Behind the Scenes,Tuesday,08:00,8509,11633,268,38,17,47,0,0.0,131,5,0.0,7341.11,29.25
+Client_27,Fashion,Instagram,Single Image,Meme/Trend,Sunday,11:00,5777,6547,330,30,31,47,0,0.0,125,2,367.97,1837.16,51.0
+Client_3,Finance,Twitter,Text/Thread,Product Promo,Thursday,19:00,4854,5360,263,36,11,49,0,0.0,91,4,552.57,5470.91,49.75
+Client_9,Healthcare,Instagram,Text/Thread,Behind the Scenes,Wednesday,11:00,3491,4253,295,35,8,58,0,0.0,46,1,0.0,1434.91,76.31
+Client_41,Food,Instagram,Reel/Video,Product Promo,Sunday,18:00,37236,48433,1226,117,94,265,33560,244.54,578,22,484.42,14994.03,30.75
+Client_33,Real Estate,Instagram,Text/Thread,Behind the Scenes,Monday,09:00,4124,4948,93,8,4,26,0,0.0,130,5,391.25,3182.02,21.37
+Client_8,Food,Twitter,Single Image,Meme/Trend,Saturday,20:00,6691,8602,329,22,24,37,0,0.0,256,4,0.0,2040.89,41.42
+Client_19,Finance,LinkedIn,Carousel,Meme/Trend,Friday,13:00,4025,4853,166,19,7,18,0,0.0,95,2,308.59,1782.95,35.1
+Client_41,Food,Instagram,Carousel,Product Promo,Wednesday,14:00,5004,5635,256,17,29,29,0,0.0,83,1,322.98,1337.49,44.5
+Client_22,Finance,LinkedIn,Text/Thread,Behind the Scenes,Thursday,17:00,3111,3814,245,12,9,25,0,0.0,130,5,0.0,3676.0,62.93
+Client_40,Finance,Twitter,Text/Thread,Educational,Saturday,16:00,6315,8021,580,46,57,84,0,0.0,157,3,131.59,1709.09,81.71
+Client_46,Fashion,Facebook,Carousel,Product Promo,Saturday,13:00,9869,13340,744,86,26,109,0,0.0,114,2,292.49,1361.15,65.78
+Client_10,Finance,Facebook,Carousel,Product Promo,Saturday,16:00,5876,7254,576,59,18,60,0,0.0,277,11,0.0,15467.7,81.63
+Client_8,Food,Facebook,Single Image,Meme/Trend,Monday,10:00,8027,10987,783,98,93,182,0,0.0,336,13,0.0,8323.77,96.88
+Client_6,Tech,Instagram,Single Image,Meme/Trend,Saturday,18:00,5142,6275,448,42,13,49,0,0.0,183,6,479.71,7183.34,72.22
+Client_24,Fashion,Instagram,Text/Thread,Product Promo,Wednesday,13:00,7966,9934,543,54,13,126,0,0.0,206,7,0.0,4763.63,62.15
+Client_27,Food,Facebook,Single Image,Educational,Sunday,17:00,8079,11005,218,26,14,65,0,0.0,340,7,0.0,8030.31,26.9
+Client_36,Fashion,Instagram,Carousel,Meme/Trend,Saturday,17:00,12987,15467,1286,131,68,368,0,0.0,436,10,275.2,13887.34,95.98
+Client_1,Fashion,LinkedIn,Carousel,Educational,Wednesday,12:00,5899,7961,254,25,25,40,0,0.0,197,5,0.0,2459.38,39.23
+Client_37,Real Estate,Twitter,Reel/Video,Meme/Trend,Sunday,12:00,38940,50613,1675,113,185,383,20677,211.16,1157,56,0.0,53501.59,40.7
+Client_41,Finance,Twitter,Reel/Video,Behind the Scenes,Monday,12:00,47233,59218,3118,419,113,348,29366,332.33,728,12,0.0,8034.15,56.94
+Client_45,Healthcare,Facebook,Reel/Video,Behind the Scenes,Monday,16:00,27019,31291,1897,239,151,253,15544,90.96,1183,49,0.0,53462.76,63.24
+Client_45,Tech,Facebook,Carousel,Product Promo,Thursday,15:00,18417,21015,782,100,47,222,0,0.0,304,5,507.37,6168.19,42.04
+Client_8,Fashion,Instagram,Reel/Video,Educational,Tuesday,21:00,28077,38662,1638,132,92,431,25784,221.44,1138,26,0.0,6172.07,54.94
+Client_7,Finance,LinkedIn,Carousel,Product Promo,Sunday,18:00,7437,8460,226,13,20,58,0,0.0,97,3,0.0,765.82,28.67
+Client_48,Tech,Instagram,Text/Thread,Behind the Scenes,Friday,13:00,5752,7894,134,10,2,15,0,0.0,86,2,151.63,1313.99,18.83
+Client_1,Healthcare,Facebook,Carousel,Product Promo,Tuesday,22:00,13311,17760,918,92,24,242,0,0.0,539,16,580.35,6772.89,64.49
+Client_30,Real Estate,Twitter,Single Image,Product Promo,Friday,10:00,1830,2336,100,14,3,17,0,0.0,46,0,274.17,0.0,49.26
+Client_27,Real Estate,Twitter,Single Image,Behind the Scenes,Sunday,14:00,6177,7328,480,27,33,84,0,0.0,174,6,0.0,2961.81,67.96
+Client_38,Food,LinkedIn,Reel/Video,Product Promo,Saturday,22:00,17972,24832,887,45,77,207,12885,101.27,666,9,0.0,6487.3,45.52
+Client_42,Finance,LinkedIn,Reel/Video,Meme/Trend,Wednesday,15:00,17658,24589,831,90,98,103,16018,157.43,373,14,0.0,16564.71,42.75
+Client_2,Healthcare,Twitter,Text/Thread,Educational,Thursday,17:00,9308,11017,758,46,34,151,0,0.0,327,5,455.79,6397.03,71.48
+Client_17,Finance,Facebook,Carousel,Behind the Scenes,Sunday,21:00,10949,14086,303,17,28,76,0,0.0,456,8,0.0,6698.6,26.05
+Client_32,Food,Instagram,Reel/Video,Product Promo,Friday,18:00,11150,15209,329,31,34,62,6247,28.09,405,16,320.31,5997.36,27.51
+Client_2,Food,Twitter,Text/Thread,Product Promo,Tuesday,21:00,8560,10859,278,15,12,60,0,0.0,214,7,0.0,4316.39,28.69
+Client_38,Real Estate,Facebook,Single Image,Product Promo,Saturday,09:00,2931,3737,238,26,13,44,0,0.0,145,3,413.68,1565.69,73.68
+Client_37,Finance,Facebook,Reel/Video,Product Promo,Sunday,15:00,19204,22102,1211,65,103,223,12253,84.21,207,5,592.17,3455.29,56.12
+Client_4,Finance,Instagram,Carousel,Behind the Scenes,Friday,14:00,6664,8323,565,65,20,90,0,0.0,325,5,512.21,4482.92,74.7
+Client_20,Real Estate,LinkedIn,Reel/Video,Meme/Trend,Saturday,16:00,5540,7497,152,12,4,39,4067,19.59,231,8,0.0,6848.25,25.14
+Client_48,Food,Facebook,Carousel,Meme/Trend,Wednesday,22:00,17921,21875,1254,119,120,170,0,0.0,192,7,367.26,3337.87,62.43
+Client_11,Healthcare,Twitter,Reel/Video,Behind the Scenes,Saturday,17:00,26896,31204,1533,113,145,388,20383,137.92,1194,55,515.28,30085.84,54.5
+Client_18,Fashion,LinkedIn,Text/Thread,Educational,Saturday,21:00,4402,4992,155,11,15,29,0,0.0,142,0,161.09,0.0,32.09
+Client_16,Tech,Instagram,Text/Thread,Product Promo,Friday,19:00,6237,6964,572,46,28,64,0,0.0,300,13,268.29,16792.8,76.58
+Client_14,Food,Instagram,Single Image,Behind the Scenes,Thursday,14:00,1559,2128,60,3,6,9,0,0.0,52,1,564.53,483.41,33.66
+Client_20,Food,Facebook,Reel/Video,Product Promo,Saturday,22:00,30056,37871,2283,139,170,445,17947,98.31,1243,19,0.0,21477.08,67.98
+Client_26,Real Estate,Instagram,Reel/Video,Behind the Scenes,Wednesday,09:00,13343,18349,983,74,57,223,11196,129.41,499,15,521.71,10575.18,67.41
+Client_50,Fashion,LinkedIn,Single Image,Meme/Trend,Thursday,19:00,2535,3442,83,7,4,21,0,0.0,90,3,0.0,3979.13,30.52
+Client_2,Real Estate,Twitter,Single Image,Product Promo,Saturday,18:00,1580,1938,147,8,5,22,0,0.0,19,0,0.0,0.0,77.49
+Client_21,Real Estate,LinkedIn,Text/Thread,Meme/Trend,Thursday,21:00,4002,4565,208,23,10,24,0,0.0,65,1,515.83,1091.48,44.55
+Client_40,Fashion,LinkedIn,Single Image,Educational,Monday,15:00,4565,5962,393,51,15,71,0,0.0,78,3,61.4,689.58,78.1
+Client_30,Real Estate,LinkedIn,Single Image,Meme/Trend,Monday,11:00,2073,2810,49,5,3,6,0,0.0,100,1,57.76,883.59,20.44
+Client_19,Finance,LinkedIn,Carousel,Behind the Scenes,Tuesday,17:00,4624,5485,275,17,29,60,0,0.0,230,4,280.08,2924.33,55.43
+Client_17,Finance,Twitter,Carousel,Product Promo,Monday,16:00,6679,8514,479,28,32,131,0,0.0,327,8,442.33,8967.91,67.48
+Client_26,Finance,Instagram,Reel/Video,Behind the Scenes,Tuesday,22:00,13506,18629,778,66,62,182,11935,115.49,572,5,0.0,2966.3,54.19
+Client_3,Finance,Instagram,Carousel,Educational,Thursday,21:00,18284,21044,1086,91,72,128,0,0.0,702,19,0.0,6686.0,50.66
+Client_32,Food,Facebook,Single Image,Educational,Friday,21:00,8253,9778,744,82,71,113,0,0.0,185,8,0.0,9263.44,82.33
+Client_36,Fashion,Twitter,Reel/Video,Meme/Trend,Thursday,15:00,29128,33339,1118,59,51,269,17700,220.42,1371,15,0.0,22281.96,34.57
+Client_37,Tech,Instagram,Carousel,Educational,Thursday,22:00,16548,19938,600,47,62,149,0,0.0,709,23,370.95,33651.66,34.88
+Client_46,Food,Instagram,Carousel,Meme/Trend,Thursday,18:00,17237,22461,1568,82,138,370,0,0.0,444,14,510.34,5598.71,84.22
+Client_48,Finance,Facebook,Reel/Video,Product Promo,Friday,17:00,19435,27032,1408,204,73,346,16767,202.64,636,11,490.86,6246.24,70.3
+Client_20,Food,Twitter,Reel/Video,Educational,Wednesday,18:00,23296,27408,913,116,54,95,12675,83.08,607,21,116.33,17600.07,34.02
+Client_28,Healthcare,Instagram,Single Image,Meme/Trend,Monday,08:00,3141,3643,174,15,8,38,0,0.0,42,1,0.0,998.03,50.33
+Client_31,Real Estate,Facebook,Text/Thread,Behind the Scenes,Tuesday,10:00,7617,8891,570,37,39,128,0,0.0,236,5,0.0,1514.69,68.36
+Client_37,Healthcare,Facebook,Carousel,Behind the Scenes,Wednesday,12:00,7479,9186,489,51,54,99,0,0.0,227,6,0.0,6354.67,62.33
+Client_17,Tech,Instagram,Reel/Video,Behind the Scenes,Sunday,20:00,39222,51857,2236,287,233,243,27218,262.0,884,34,0.0,34372.42,51.44
+Client_43,Fashion,LinkedIn,Carousel,Meme/Trend,Wednesday,17:00,7413,8328,730,55,63,136,0,0.0,79,2,144.45,1640.51,89.3
+Client_42,Finance,Facebook,Text/Thread,Educational,Thursday,21:00,8421,9484,259,17,26,61,0,0.0,147,1,0.0,1043.21,29.0
+Client_13,Finance,LinkedIn,Reel/Video,Behind the Scenes,Friday,21:00,23610,31422,752,69,23,210,19532,138.81,694,7,0.0,6725.56,30.03
+Client_33,Finance,Twitter,Reel/Video,Meme/Trend,Tuesday,19:00,36646,40397,2581,313,304,696,25091,215.05,1178,25,0.0,17989.61,71.48
+Client_19,Food,Instagram,Reel/Video,Educational,Thursday,13:00,48649,61926,3126,240,265,868,26942,237.95,1743,48,0.0,10898.35,62.21
+Client_25,Healthcare,Twitter,Carousel,Meme/Trend,Sunday,18:00,11665,13600,1081,90,86,290,0,0.0,423,6,0.0,6839.36,89.22
+Client_16,Fashion,Facebook,Text/Thread,Educational,Friday,08:00,3849,4951,163,20,14,20,0,0.0,69,2,486.42,2851.94,37.93
+Client_22,Finance,Instagram,Single Image,Behind the Scenes,Sunday,08:00,8390,10127,274,36,29,29,0,0.0,105,2,116.38,982.65,29.51
+Client_7,Real Estate,Facebook,Carousel,Product Promo,Friday,09:00,11905,16215,813,49,20,235,0,0.0,499,24,586.06,29187.55,63.12
+Client_50,Fashion,LinkedIn,Reel/Video,Product Promo,Tuesday,21:00,22628,31074,736,58,47,148,19258,72.09,811,18,117.64,8324.23,29.4
+Client_9,Finance,Twitter,Single Image,Meme/Trend,Thursday,22:00,5611,7022,150,13,14,25,0,0.0,205,3,0.0,3670.14,24.22
+Client_28,Healthcare,Twitter,Text/Thread,Product Promo,Thursday,20:00,3839,5138,187,9,6,19,0,0.0,162,7,236.07,5055.02,38.73
+Client_21,Healthcare,Instagram,Carousel,Behind the Scenes,Monday,21:00,13527,15114,954,115,82,194,0,0.0,295,7,0.0,7966.11,66.89
+Client_20,Real Estate,Facebook,Carousel,Product Promo,Monday,16:00,10878,13284,777,107,64,173,0,0.0,301,7,0.0,8456.14,69.33
+Client_11,Real Estate,Facebook,Text/Thread,Product Promo,Monday,22:00,7303,9608,660,67,48,94,0,0.0,222,4,0.0,4736.64,80.05
+Client_37,Finance,Facebook,Carousel,Product Promo,Thursday,13:00,16738,22059,1656,101,43,289,0,0.0,587,14,466.11,19932.44,83.96
+Client_24,Finance,LinkedIn,Carousel,Meme/Trend,Monday,10:00,2925,3480,214,28,16,27,0,0.0,73,2,230.32,1914.16,65.55
+Client_38,Tech,Twitter,Text/Thread,Meme/Trend,Saturday,14:00,2687,3030,145,9,6,16,0,0.0,99,2,0.0,2667.24,44.06
+Client_11,Real Estate,Twitter,Text/Thread,Behind the Scenes,Monday,17:00,7833,10903,672,43,21,162,0,0.0,118,0,431.96,0.0,77.12
+Client_20,Tech,Twitter,Reel/Video,Behind the Scenes,Tuesday,10:00,21938,26564,947,96,30,152,13609,76.7,243,3,0.0,789.74,37.56
+Client_29,Tech,Twitter,Reel/Video,Meme/Trend,Tuesday,21:00,45195,57138,1148,62,78,185,30609,185.56,1134,49,469.07,41953.46,21.93
+Client_46,Healthcare,Facebook,Reel/Video,Behind the Scenes,Friday,18:00,36144,46963,1907,139,113,397,32283,369.03,1425,51,438.96,48123.25,47.57
+Client_46,Fashion,Instagram,Reel/Video,Meme/Trend,Monday,20:00,14000,19411,886,111,102,181,12135,93.01,150,5,579.31,2787.26,61.51
+Client_7,Healthcare,Facebook,Text/Thread,Educational,Wednesday,10:00,6052,6738,538,28,34,98,0,0.0,268,6,0.0,1910.0,77.59
+Client_21,Tech,LinkedIn,Single Image,Educational,Thursday,22:00,1869,2142,179,21,4,52,0,0.0,32,3,0.0,2120.76,92.14
+Client_18,Food,Facebook,Single Image,Product Promo,Wednesday,15:00,6732,9306,619,34,27,135,0,0.0,131,3,0.0,4302.49,81.44
+Client_41,Food,Twitter,Reel/Video,Educational,Sunday,10:00,48155,53388,3403,481,74,717,30743,115.74,1951,70,217.54,51013.88,65.31
+Client_11,Fashion,Facebook,Carousel,Product Promo,Monday,22:00,13002,16398,700,98,45,70,0,0.0,371,16,0.0,16783.62,47.24
+Client_26,Healthcare,Twitter,Single Image,Product Promo,Sunday,10:00,6536,7681,486,72,50,69,0,0.0,285,6,456.55,5592.04,69.68
+Client_43,Fashion,Facebook,Text/Thread,Behind the Scenes,Wednesday,11:00,4913,6304,474,38,41,79,0,0.0,100,4,0.0,2219.67,86.54
+Client_35,Tech,Twitter,Single Image,Product Promo,Sunday,22:00,2066,2839,63,8,5,6,0,0.0,21,0,0.0,0.0,26.7
+Client_15,Real Estate,Instagram,Reel/Video,Product Promo,Sunday,12:00,34107,42072,1018,149,58,224,21710,237.42,1448,71,304.48,100615.68,28.58
+Client_46,Tech,Facebook,Carousel,Educational,Monday,11:00,9380,12615,656,85,27,194,0,0.0,456,5,0.0,6879.3,68.99
+Client_34,Finance,Twitter,Reel/Video,Behind the Scenes,Tuesday,21:00,30491,38745,1814,190,155,386,23429,193.81,384,5,120.09,7068.16,56.15
+Client_27,Real Estate,Instagram,Single Image,Behind the Scenes,Monday,18:00,6726,8528,378,54,31,109,0,0.0,81,3,0.0,3892.93,57.21
+Client_6,Finance,Twitter,Text/Thread,Product Promo,Saturday,11:00,4373,5488,102,12,2,28,0,0.0,136,3,0.0,1358.97,22.15
+Client_31,Fashion,Twitter,Reel/Video,Educational,Wednesday,21:00,22161,25685,1026,57,84,108,13602,40.96,928,43,0.0,22415.88,38.7
+Client_45,Healthcare,Instagram,Single Image,Product Promo,Sunday,10:00,9945,13308,949,121,77,239,0,0.0,348,11,585.99,15309.02,93.75
+Client_43,Tech,Instagram,Text/Thread,Product Promo,Thursday,14:00,3082,3668,216,12,18,45,0,0.0,67,1,389.52,734.44,63.52
+Client_13,Healthcare,Twitter,Text/Thread,Educational,Saturday,16:00,9967,12815,470,67,46,89,0,0.0,230,4,56.76,4509.16,45.36
+Client_35,Food,Facebook,Single Image,Educational,Tuesday,15:00,7748,9641,539,36,18,58,0,0.0,117,3,0.0,1813.63,56.52
+Client_13,Finance,Facebook,Single Image,Product Promo,Wednesday,11:00,1417,1715,29,3,2,3,0,0.0,42,1,282.13,454.03,17.57
+Client_45,Healthcare,Twitter,Text/Thread,Educational,Thursday,17:00,9306,12169,820,87,43,131,0,0.0,215,3,322.76,4187.82,78.14
+Client_23,Food,LinkedIn,Carousel,Product Promo,Friday,09:00,6904,9115,664,55,62,93,0,0.0,119,5,0.0,1064.3,85.16
+Client_22,Food,LinkedIn,Single Image,Educational,Tuesday,11:00,2487,2880,166,21,4,17,0,0.0,44,0,0.0,0.0,56.26
+Client_24,Finance,Instagram,Carousel,Behind the Scenes,Saturday,10:00,8267,11352,179,21,10,46,0,0.0,119,5,0.0,3965.32,20.83
+Client_19,Tech,Twitter,Reel/Video,Educational,Wednesday,11:00,27209,31108,2555,330,100,448,15935,137.15,1335,26,469.7,25051.61,84.88
+Client_49,Fashion,Instagram,Single Image,Behind the Scenes,Thursday,16:00,8668,11749,844,116,34,98,0,0.0,249,9,142.09,6340.96,84.75
+Client_16,Finance,Twitter,Carousel,Meme/Trend,Tuesday,12:00,10745,14116,666,65,76,129,0,0.0,357,12,163.96,16360.2,58.6
+Client_28,Healthcare,Twitter,Text/Thread,Meme/Trend,Thursday,14:00,1412,1619,123,9,3,30,0,0.0,30,0,371.18,0.0,78.61
+Client_5,Food,Twitter,Single Image,Behind the Scenes,Monday,16:00,8543,10209,432,29,18,98,0,0.0,208,2,482.23,2809.18,45.44
+Client_17,Fashion,LinkedIn,Single Image,Product Promo,Sunday,12:00,4293,5591,171,21,16,46,0,0.0,75,2,599.12,2356.2,39.8
+Client_47,Food,Facebook,Single Image,Educational,Thursday,11:00,1728,2391,148,18,3,34,0,0.0,85,4,0.0,1983.41,79.03
+Client_48,Finance,Twitter,Text/Thread,Product Promo,Thursday,20:00,8164,10919,367,25,35,87,0,0.0,150,4,256.09,3803.04,42.35
+Client_22,Fashion,Facebook,Single Image,Meme/Trend,Thursday,11:00,9867,12094,738,66,72,153,0,0.0,227,2,557.18,799.6,70.16
+Client_13,Healthcare,Twitter,Reel/Video,Product Promo,Thursday,12:00,48756,59283,2826,234,328,643,29131,129.47,1803,30,0.0,7046.7,55.62
+Client_48,Finance,LinkedIn,Carousel,Product Promo,Thursday,22:00,3752,4869,96,5,6,12,0,0.0,166,4,594.28,1471.52,21.34
+Client_1,Fashion,LinkedIn,Carousel,Educational,Thursday,09:00,3983,4751,340,39,12,73,0,0.0,89,1,0.0,558.07,78.37
+Client_46,Healthcare,Twitter,Carousel,Behind the Scenes,Thursday,17:00,19527,23406,1279,126,84,137,0,0.0,266,9,0.0,5857.35,56.02
+Client_41,Fashion,LinkedIn,Text/Thread,Behind the Scenes,Saturday,22:00,1893,2184,131,12,7,30,0,0.0,71,0,181.83,0.0,63.97
+Client_17,Food,Instagram,Carousel,Educational,Friday,08:00,6122,7489,495,30,28,124,0,0.0,184,7,0.0,5503.52,74.39
+Client_5,Tech,Twitter,Reel/Video,Product Promo,Friday,18:00,30463,39347,2255,216,122,405,18033,56.71,609,23,229.91,26985.41,66.21
+Client_43,Fashion,LinkedIn,Text/Thread,Product Promo,Saturday,12:00,1285,1594,54,3,5,11,0,0.0,21,0,0.0,0.0,38.22
+Client_1,Finance,LinkedIn,Text/Thread,Product Promo,Sunday,14:00,3036,3501,234,32,17,44,0,0.0,36,1,264.84,600.82,72.46
+Client_43,Finance,LinkedIn,Carousel,Educational,Saturday,10:00,5052,6934,181,9,4,18,0,0.0,216,8,171.31,10775.77,28.23
+Client_1,Healthcare,Instagram,Text/Thread,Meme/Trend,Saturday,13:00,3143,3558,145,15,5,20,0,0.0,99,4,177.82,1350.6,39.6
+Client_32,Fashion,Instagram,Text/Thread,Product Promo,Saturday,16:00,7806,9660,197,25,16,34,0,0.0,99,1,0.0,1197.81,23.44
+Client_43,Tech,LinkedIn,Single Image,Meme/Trend,Monday,13:00,4178,5347,411,49,36,121,0,0.0,157,8,0.0,11771.42,99.35
+Client_40,Food,Instagram,Text/Thread,Product Promo,Monday,10:00,4440,5564,352,35,31,36,0,0.0,48,1,219.87,1159.29,68.79
+Client_21,Finance,Facebook,Text/Thread,Product Promo,Friday,20:00,4766,5531,238,27,10,58,0,0.0,236,6,0.0,2247.28,47.0
+Client_29,Tech,Twitter,Single Image,Product Promo,Monday,21:00,6644,7764,522,43,21,57,0,0.0,310,15,384.43,10438.98,65.11
+Client_20,Fashion,Twitter,Reel/Video,Educational,Saturday,11:00,12914,14407,1283,184,41,172,8134,85.48,234,7,0.0,7997.4,87.52
+Client_11,Fashion,LinkedIn,Text/Thread,Meme/Trend,Thursday,14:00,2984,3824,132,14,15,18,0,0.0,132,3,0.0,2153.15,40.35
+Client_25,Food,Twitter,Carousel,Meme/Trend,Monday,13:00,10917,12073,551,74,52,156,0,0.0,369,5,191.51,4013.73,51.33
+Client_24,Fashion,LinkedIn,Text/Thread,Meme/Trend,Thursday,12:00,4893,5609,172,8,12,42,0,0.0,145,6,0.0,8769.84,32.17
+Client_32,Tech,Instagram,Text/Thread,Behind the Scenes,Saturday,08:00,1728,2415,51,7,1,12,0,0.0,83,3,0.0,2587.47,27.64
+Client_17,Real Estate,Twitter,Text/Thread,Educational,Friday,17:00,2365,2776,137,19,7,33,0,0.0,26,0,193.73,0.0,55.75
+Client_20,Tech,LinkedIn,Reel/Video,Meme/Trend,Friday,12:00,5349,7121,382,54,22,82,4773,37.32,93,6,0.0,3172.4,67.91
+Client_5,Tech,Twitter,Reel/Video,Meme/Trend,Friday,14:00,49954,64483,4102,346,140,1024,43784,291.03,1115,55,0.0,11112.87,75.58
+Client_49,Fashion,Facebook,Text/Thread,Educational,Wednesday,22:00,1395,1608,48,3,3,9,0,0.0,20,0,152.1,0.0,30.38
+Client_7,Real Estate,Twitter,Text/Thread,Product Promo,Monday,12:00,8400,11540,241,27,6,28,0,0.0,125,1,372.11,821.27,24.19
+Client_22,Tech,Instagram,Reel/Video,Behind the Scenes,Sunday,11:00,34466,40095,2872,251,206,839,19235,144.3,1388,47,0.0,32054.97,81.35
+Client_45,Food,Facebook,Text/Thread,Educational,Wednesday,15:00,5171,6635,506,69,50,50,0,0.0,231,6,64.12,2158.58,87.81
+Client_15,Real Estate,Twitter,Text/Thread,Meme/Trend,Thursday,19:00,5360,6198,530,77,53,54,0,0.0,130,1,0.0,1081.31,89.61
+Client_46,Food,Instagram,Single Image,Product Promo,Tuesday,15:00,3502,4838,333,32,28,79,0,0.0,49,1,441.57,1330.82,90.67
+Client_6,Real Estate,Instagram,Single Image,Product Promo,Thursday,19:00,1717,2401,169,16,18,49,0,0.0,50,1,166.4,1179.23,98.73
+Client_45,Finance,Instagram,Carousel,Behind the Scenes,Sunday,11:00,7782,10667,632,45,28,123,0,0.0,357,5,557.5,5118.06,71.58
+Client_6,Food,Instagram,Single Image,Behind the Scenes,Saturday,17:00,5946,8164,472,57,40,121,0,0.0,289,7,172.95,2452.78,78.07
+Client_44,Healthcare,LinkedIn,Reel/Video,Educational,Friday,18:00,7743,9371,683,99,53,68,3922,31.32,339,16,0.0,19242.64,78.45
+Client_8,Food,LinkedIn,Reel/Video,Behind the Scenes,Sunday,19:00,9167,10108,808,65,82,128,4707,44.19,145,3,379.38,1804.68,79.48
+Client_12,Food,Twitter,Carousel,Meme/Trend,Saturday,14:00,9980,11850,971,54,98,126,0,0.0,385,16,435.22,4293.38,84.19
+Client_13,Tech,Facebook,Carousel,Meme/Trend,Monday,10:00,16332,20649,767,90,91,192,0,0.0,418,13,0.0,7371.95,46.96
+Client_10,Real Estate,Facebook,Reel/Video,Meme/Trend,Thursday,18:00,47259,56295,3420,368,219,671,37670,181.46,1993,35,249.22,45954.43,66.59
+Client_45,Tech,LinkedIn,Reel/Video,Educational,Saturday,19:00,16788,20257,972,140,30,197,10159,71.07,267,29,68.7,14880.25,53.66
+Client_18,Food,Twitter,Reel/Video,Product Promo,Sunday,17:00,41667,56644,3001,232,256,520,24696,88.44,1232,45,62.66,42519.44,64.73
+Client_35,Food,LinkedIn,Text/Thread,Meme/Trend,Monday,16:00,3294,4611,251,20,8,41,0,0.0,126,5,272.93,5554.82,65.35
+Client_17,Real Estate,Instagram,Carousel,Product Promo,Monday,09:00,12651,17322,435,47,16,91,0,0.0,531,7,366.29,7339.03,31.32
+Client_29,Healthcare,Facebook,Single Image,Educational,Friday,15:00,4636,5338,455,52,20,49,0,0.0,221,10,0.0,10569.05,83.58
+Client_23,Healthcare,Facebook,Single Image,Behind the Scenes,Tuesday,19:00,2167,2733,79,4,8,11,0,0.0,37,0,576.58,0.0,31.66
+Client_42,Healthcare,Twitter,Reel/Video,Educational,Saturday,13:00,37192,43756,1879,263,112,219,20838,144.05,1405,44,396.26,24209.66,44.73
+Client_41,Fashion,LinkedIn,Text/Thread,Product Promo,Wednesday,22:00,1031,1231,85,7,9,12,0,0.0,21,0,0.0,0.0,73.73
+Client_32,Fashion,Facebook,Single Image,Product Promo,Friday,13:00,3156,4294,120,6,6,35,0,0.0,79,1,146.65,1146.83,35.6
+Client_9,Healthcare,Facebook,Single Image,Behind the Scenes,Monday,18:00,8860,10009,211,17,20,28,0,0.0,374,13,0.0,10658.97,20.96
+Client_12,Fashion,LinkedIn,Carousel,Meme/Trend,Wednesday,20:00,5080,6165,400,22,37,117,0,0.0,194,3,0.0,3356.47,76.28
+Client_21,Finance,Twitter,Single Image,Product Promo,Saturday,09:00,6305,8737,388,47,43,56,0,0.0,223,3,0.0,2185.41,56.98
+Client_47,Tech,Instagram,Carousel,Educational,Thursday,15:00,16174,18592,397,49,29,78,0,0.0,727,35,0.0,37805.0,23.0
+Client_49,Tech,Instagram,Text/Thread,Educational,Tuesday,09:00,7541,9689,700,87,63,168,0,0.0,301,5,384.06,7270.21,90.81
+Client_1,Healthcare,Facebook,Carousel,Meme/Trend,Tuesday,22:00,16486,19881,396,39,14,116,0,0.0,387,14,209.54,11592.87,23.06
+Client_7,Food,Facebook,Reel/Video,Meme/Trend,Thursday,11:00,47497,64963,4173,232,85,801,31799,121.46,1139,44,0.0,29079.25,74.94
+Client_35,Food,Instagram,Carousel,Behind the Scenes,Monday,15:00,14348,16315,846,55,72,122,0,0.0,370,8,0.0,10878.81,51.34
+Client_22,Fashion,Twitter,Carousel,Product Promo,Tuesday,18:00,12330,14871,674,57,72,94,0,0.0,216,2,0.0,1494.75,48.94
+Client_48,Real Estate,LinkedIn,Text/Thread,Meme/Trend,Tuesday,09:00,3167,4417,93,9,6,21,0,0.0,47,1,0.0,852.42,27.4
+Client_6,Fashion,Instagram,Reel/Video,Meme/Trend,Tuesday,17:00,18924,21699,1135,143,49,267,10906,133.83,747,20,0.0,11337.81,56.66
+Client_38,Fashion,LinkedIn,Carousel,Educational,Tuesday,09:00,4665,5524,136,10,12,31,0,0.0,126,3,435.63,2559.1,27.25
+Client_15,Tech,LinkedIn,Text/Thread,Educational,Wednesday,14:00,4505,5325,159,10,3,22,0,0.0,200,12,0.0,13322.48,28.97
+Client_31,Healthcare,Twitter,Reel/Video,Behind the Scenes,Friday,09:00,16801,20633,405,24,22,116,12657,65.55,769,13,78.67,15186.35,22.7
+Client_24,Finance,Twitter,Carousel,Behind the Scenes,Tuesday,18:00,9846,13631,483,38,14,49,0,0.0,315,14,0.0,9362.35,39.9
+Client_35,Healthcare,Facebook,Carousel,Behind the Scenes,Wednesday,19:00,11731,14255,1067,67,100,132,0,0.0,392,18,156.11,14031.01,78.33
+Client_29,Healthcare,Twitter,Carousel,Product Promo,Thursday,09:00,12241,16111,287,19,21,43,0,0.0,551,24,0.0,32721.29,20.33
+Client_26,Healthcare,Twitter,Text/Thread,Meme/Trend,Saturday,16:00,1953,2693,117,6,9,28,0,0.0,29,0,486.91,0.0,55.11
+Client_33,Food,Instagram,Carousel,Meme/Trend,Friday,19:00,7539,9990,382,48,22,58,0,0.0,130,2,375.66,423.04,45.51
+Client_18,Fashion,Facebook,Single Image,Product Promo,Saturday,11:00,8056,9577,334,20,14,69,0,0.0,174,6,0.0,8432.53,36.49
+Client_4,Tech,LinkedIn,Reel/Video,Product Promo,Sunday,13:00,10758,13927,759,111,39,219,9264,49.51,165,22,0.0,13684.57,70.54
+Client_17,Fashion,LinkedIn,Single Image,Educational,Sunday,15:00,1271,1495,27,3,2,7,0,0.0,42,1,0.0,1429.35,20.64
+Client_12,Finance,LinkedIn,Single Image,Educational,Tuesday,17:00,3146,3653,221,30,13,41,0,0.0,123,3,546.19,965.4,65.22
+Client_42,Real Estate,Twitter,Carousel,Meme/Trend,Monday,19:00,18964,22465,849,117,86,201,0,0.0,332,5,0.0,2594.15,44.45
+Client_35,Healthcare,LinkedIn,Reel/Video,Behind the Scenes,Sunday,19:00,24540,27728,1244,75,26,331,18866,76.65,1001,20,485.82,4244.3,45.94
+Client_8,Fashion,Instagram,Carousel,Product Promo,Sunday,08:00,18704,23270,1216,114,44,202,0,0.0,302,3,0.0,3047.19,56.68
+Client_44,Tech,Instagram,Single Image,Meme/Trend,Saturday,22:00,7938,9949,689,44,76,72,0,0.0,215,3,0.0,1480.95,74.66
+Client_34,Fashion,Instagram,Text/Thread,Behind the Scenes,Friday,10:00,3681,5143,139,20,6,16,0,0.0,85,2,542.57,1971.72,33.08
+Client_46,Real Estate,Twitter,Carousel,Product Promo,Sunday,08:00,14409,18820,1008,79,108,155,0,0.0,431,10,0.0,12539.35,63.03
+Client_21,Finance,LinkedIn,Carousel,Educational,Tuesday,20:00,3270,3741,182,23,21,47,0,0.0,47,1,0.0,388.07,56.16
+Client_32,Finance,Twitter,Single Image,Educational,Thursday,09:00,7172,8952,419,61,33,95,0,0.0,111,5,260.75,4570.71,57.03
+Client_50,Real Estate,Twitter,Carousel,Educational,Wednesday,15:00,16428,18500,803,56,84,138,0,0.0,475,7,82.77,4579.06,44.27
+Client_45,Fashion,LinkedIn,Text/Thread,Product Promo,Saturday,17:00,3270,3803,124,15,3,29,0,0.0,51,2,0.0,1366.38,35.18
+Client_34,Healthcare,Instagram,Text/Thread,Behind the Scenes,Thursday,14:00,2365,3219,53,4,1,6,0,0.0,77,3,470.98,2432.08,18.2
+Client_30,Real Estate,Facebook,Text/Thread,Behind the Scenes,Friday,16:00,9691,12681,416,27,44,44,0,0.0,388,11,268.01,8257.78,36.86
+Client_36,Food,Facebook,Carousel,Product Promo,Sunday,19:00,14872,20514,620,36,35,179,0,0.0,590,15,170.4,6582.03,39.35
+Client_2,Finance,Twitter,Text/Thread,Educational,Wednesday,10:00,9702,12571,508,44,12,88,0,0.0,261,5,92.79,4920.74,45.21
+Client_21,Fashion,Instagram,Reel/Video,Product Promo,Wednesday,08:00,47080,60221,3790,306,284,862,24673,133.1,2310,75,0.0,19453.86,74.9
+Client_25,Food,Facebook,Single Image,Meme/Trend,Friday,21:00,2324,2905,104,9,5,13,0,0.0,85,0,326.2,0.0,37.92
+Client_34,Fashion,Instagram,Single Image,Behind the Scenes,Thursday,20:00,4141,4743,236,32,6,57,0,0.0,187,7,472.85,2865.53,53.77
+Client_7,Finance,LinkedIn,Single Image,Product Promo,Tuesday,20:00,4209,5084,372,34,40,94,0,0.0,107,1,576.91,936.97,86.31
+Client_17,Food,Facebook,Reel/Video,Meme/Trend,Saturday,22:00,29870,33700,1347,193,48,210,17153,62.53,512,20,0.0,29639.73,40.49
+Client_44,Healthcare,LinkedIn,Reel/Video,Meme/Trend,Friday,15:00,22289,27782,1093,85,66,244,16785,118.56,679,23,0.0,15773.12,44.91
+Client_23,Healthcare,Facebook,Reel/Video,Meme/Trend,Thursday,18:00,16588,23110,407,52,36,86,10315,39.21,415,13,172.68,17373.29,23.56
+Client_3,Tech,Twitter,Reel/Video,Educational,Thursday,10:00,48069,55475,1378,201,82,257,28872,98.3,1139,38,436.26,31125.24,26.84
+Client_28,Healthcare,LinkedIn,Single Image,Behind the Scenes,Wednesday,18:00,2593,2876,176,15,20,30,0,0.0,70,2,166.32,459.65,62.52
+Client_20,Fashion,LinkedIn,Reel/Video,Educational,Tuesday,13:00,17644,19775,924,73,84,253,11023,102.38,359,15,542.23,11356.42,50.86
+Client_21,Food,Twitter,Text/Thread,Behind the Scenes,Monday,10:00,6977,8795,577,84,36,163,0,0.0,228,9,92.79,9615.16,82.92
+Client_3,Food,Twitter,Carousel,Educational,Saturday,11:00,16794,22827,488,71,29,99,0,0.0,170,4,398.86,4122.37,27.52
+Client_8,Healthcare,Twitter,Carousel,Meme/Trend,Saturday,15:00,17326,21021,828,120,97,178,0,0.0,183,7,216.07,4193.39,47.49
+Client_19,Finance,Twitter,Text/Thread,Meme/Trend,Saturday,12:00,5268,6351,333,34,32,40,0,0.0,89,2,354.01,822.91,56.06
+Client_50,Tech,Instagram,Reel/Video,Meme/Trend,Friday,14:00,14748,16619,314,44,9,78,9757,78.78,521,15,417.24,19608.25,20.3
+Client_24,Food,Instagram,Carousel,Educational,Friday,12:00,9849,13642,473,61,31,133,0,0.0,352,14,0.0,2938.41,47.68
+Client_48,Finance,Facebook,Single Image,Behind the Scenes,Wednesday,10:00,4709,6364,393,35,17,110,0,0.0,125,1,484.78,1293.0,79.29
+Client_12,Healthcare,Twitter,Carousel,Meme/Trend,Wednesday,16:00,14273,19868,505,57,51,131,0,0.0,472,7,0.0,10293.94,35.07
+Client_11,Fashion,LinkedIn,Text/Thread,Behind the Scenes,Tuesday,09:00,3809,4303,320,32,26,82,0,0.0,166,5,0.0,6442.7,81.24
+Client_50,Food,Instagram,Reel/Video,Behind the Scenes,Tuesday,11:00,23116,25507,1886,123,154,393,17643,147.09,254,9,0.0,9223.22,74.38
+Client_7,Fashion,LinkedIn,Single Image,Product Promo,Thursday,22:00,2036,2566,80,10,7,20,0,0.0,74,1,395.09,1029.9,38.66
+Client_27,Fashion,Instagram,Reel/Video,Meme/Trend,Wednesday,18:00,49298,58405,4514,267,313,777,38050,250.26,1461,15,317.58,15200.81,80.12
+Client_40,Fashion,Twitter,Carousel,Product Promo,Tuesday,16:00,15188,18068,1401,162,116,379,0,0.0,223,5,0.0,4145.42,91.16
+Client_31,Fashion,Facebook,Reel/Video,Educational,Monday,13:00,24683,31639,1551,157,149,222,16119,185.59,275,4,450.26,5687.21,56.66
+Client_7,Real Estate,Facebook,Text/Thread,Behind the Scenes,Tuesday,20:00,1504,2019,82,11,9,12,0,0.0,26,1,0.0,1450.43,50.99
+Client_41,Food,LinkedIn,Text/Thread,Product Promo,Thursday,10:00,1107,1510,59,7,5,13,0,0.0,37,1,0.0,686.15,51.05
+Client_12,Healthcare,Instagram,Single Image,Behind the Scenes,Tuesday,09:00,2531,3095,172,23,19,35,0,0.0,65,0,0.0,0.0,66.18
+Client_36,Finance,LinkedIn,Single Image,Product Promo,Thursday,12:00,4288,4903,193,9,17,46,0,0.0,79,2,0.0,2736.73,41.57
+Client_21,Tech,LinkedIn,Carousel,Educational,Tuesday,08:00,2911,3691,225,32,22,52,0,0.0,95,9,0.0,5518.06,76.49
+Client_37,Tech,Twitter,Text/Thread,Product Promo,Thursday,12:00,1928,2693,103,6,3,17,0,0.0,48,1,0.0,223.19,45.01
+Client_49,Tech,LinkedIn,Text/Thread,Behind the Scenes,Thursday,09:00,3014,4125,281,15,23,32,0,0.0,41,5,0.0,2785.38,78.34
+Client_7,Healthcare,Facebook,Text/Thread,Behind the Scenes,Sunday,19:00,1133,1262,49,7,3,11,0,0.0,52,0,66.11,0.0,41.56
+Client_20,Fashion,Twitter,Carousel,Product Promo,Wednesday,13:00,7105,8003,553,72,56,114,0,0.0,72,2,192.83,2440.85,75.27
+Client_43,Real Estate,Twitter,Single Image,Product Promo,Friday,16:00,4627,5326,143,13,4,38,0,0.0,185,8,0.0,8223.8,28.79
+Client_16,Real Estate,LinkedIn,Text/Thread,Educational,Saturday,09:00,3658,4561,155,19,10,18,0,0.0,148,5,0.0,4630.35,37.15
+Client_20,Tech,Instagram,Text/Thread,Meme/Trend,Saturday,10:00,2852,3318,210,20,12,41,0,0.0,67,2,0.0,2377.27,66.75
+Client_20,Fashion,Instagram,Carousel,Product Promo,Tuesday,15:00,9910,13626,503,47,41,70,0,0.0,257,3,0.0,1240.37,44.87
+Client_4,Fashion,Instagram,Reel/Video,Meme/Trend,Wednesday,13:00,30559,33766,1737,133,117,358,17071,67.06,978,23,132.84,19615.49,51.62
+Client_4,Real Estate,Instagram,Reel/Video,Product Promo,Friday,12:00,37509,45564,3534,245,137,478,21997,191.01,1153,16,405.49,23146.61,78.81
+Client_46,Healthcare,LinkedIn,Reel/Video,Behind the Scenes,Saturday,08:00,18930,21396,721,80,66,128,9208,91.28,855,17,144.07,7899.02,35.36
